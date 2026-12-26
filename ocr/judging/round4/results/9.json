@@ -1,0 +1,86 @@
+{
+ "poster": 9,
+ "poster_word_count": 35,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "PASSPORT (icon)"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Labels stay with their values and each selection item is whole."
+  },
+  "B": {
+   "missed_words": [
+    "URGENT",
+    "REQUIREMENT",
+    "FOR",
+    "SAUDI",
+    "ARABIA",
+    "Professional",
+    "Barber",
+    "Fresh",
+    "1500",
+    "حلاق",
+    "PASSPORT (icon)"
+   ],
+   "wrong_words": [
+    "00",
+    "Ovo",
+    "Y;",
+    "hye",
+    "3|",
+    "aad"
+   ],
+   "order_score": 6,
+   "order_reason": "What it read runs top to bottom, but the headline and job title are gone and the last items are read across.",
+   "grouping_score": 5,
+   "grouping_reason": "Most labels sit by their values, but the job title is missing and Send CV, Work Video, Passport Copy are mixed."
+  },
+  "C": {
+   "missed_words": [
+    "حلاق"
+   ],
+   "wrong_words": [
+    "Ex",
+    "D24j",
+    "G1"
+   ],
+   "order_score": 8,
+   "order_reason": "Follows the poster until the last row, which is read across with junk in it.",
+   "grouping_score": 7,
+   "grouping_reason": "Details are well paired, but Send CV, Work Video and Passport Copy are split up."
+  },
+  "D": {
+   "missed_words": [
+    "حلاق"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Labels stay with their values and each selection item is whole."
+  },
+  "E": {
+   "missed_words": [
+    "حلاق"
+   ],
+   "wrong_words": [
+    "001",
+    "UDE",
+    "ENEN",
+    "n",
+    "L",
+    "TTRLI",
+    "gs",
+    "a"
+   ],
+   "order_score": 7,
+   "order_reason": "Right order overall, but junk breaks in and the last row is read across.",
+   "grouping_score": 6,
+   "grouping_reason": "Junk splits Duty from 10 Hours, and the three selection items are split up."
+  }
+ }
+}

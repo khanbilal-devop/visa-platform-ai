@@ -1,0 +1,155 @@
+{
+ "poster": 20,
+ "poster_word_count": 53,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "ADVT.",
+    "Release",
+    "Date",
+    "SHM",
+    "1-12-2026",
+    "Urgently",
+    "Required",
+    "for",
+    "RUSSIA",
+    "Working",
+    "Video",
+    "&",
+    "Complete",
+    "Set",
+    "of",
+    "Documents",
+    "KAMAZ",
+    "KAMAZ",
+    "Truck",
+    "Trailer",
+    "Driver",
+    "Road",
+    "Train",
+    "6",
+    "×",
+    "4",
+    "×",
+    "6",
+    "Attractive",
+    "Salary",
+    "80896",
+    "62645",
+    "SOC",
+    "SHELLA",
+    "OVERSEAS",
+    "Vyaparabhavan",
+    "Floor"
+   ],
+   "wrong_words": [
+    "KAR",
+    "ler",
+    "as",
+    "EWES",
+    "as",
+    "ee",
+    "%",
+    "Vi",
+    "bh:",
+    "Fl",
+    "4",
+    "N",
+    "YOpIR",
+    "ORIEN",
+    "BSG",
+    "Hina",
+    "FOR",
+    "ww"
+   ],
+   "order_score": 1,
+   "order_reason": "Headline, job and phone are gone; only footer bits remain and they are out of order",
+   "grouping_score": 2,
+   "grouping_reason": "Address lines are split and mixed with the email; no job details to group"
+  },
+  "B": {
+   "missed_words": [
+    "Release",
+    "Date",
+    "Bldg"
+   ],
+   "wrong_words": [
+    "Reledse",
+    "Dafe",
+    "BIdg"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster top to bottom; only the logo name comes after the address and email",
+   "grouping_score": 10,
+   "grouping_reason": "Every block stays together: job with wheel type, address, email and licence"
+  },
+  "C": {
+   "missed_words": [
+    "ADVT.",
+    "Release",
+    "Date",
+    "SHM",
+    "1-12-2026",
+    "KAMAZ (on truck)"
+   ],
+   "wrong_words": [
+    "&amp;"
+   ],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from headline to footer",
+   "grouping_score": 10,
+   "grouping_reason": "Job, phone, company name, address and licence all stay together"
+  },
+  "D": {
+   "missed_words": [
+    "Release",
+    "Date",
+    "SHM",
+    "1-12-2026"
+   ],
+   "wrong_words": [
+    "Kelease",
+    "uge",
+    ">nm",
+    "1-12-2020",
+    "CBEEE",
+    "Srm",
+    "@",
+    "a",
+    "GCA",
+    "gs",
+    "5"
+   ],
+   "order_score": 7,
+   "order_reason": "Main part is in order, but footer lines jump between columns and junk sits in between",
+   "grouping_score": 6,
+   "grouping_reason": "Job block is fine, but the address is broken up by the email and company name, and CONSULTANTS is cut off from its name"
+  },
+  "E": {
+   "missed_words": [
+    "ADVT.",
+    "Release",
+    "Date",
+    "SHM",
+    "1-12-2026",
+    "KAMAZ (on truck)",
+    "II",
+    "cv4shella@gmail.com"
+   ],
+   "wrong_words": [
+    "ADU",
+    "Eeudube",
+    "Doie",
+    "DutlCLLULO",
+    "0-",
+    "KANVuA",
+    "Il",
+    "cvashella@gmail.com"
+   ],
+   "order_score": 7,
+   "order_reason": "Main part is in order, but footer columns are mixed",
+   "grouping_score": 6,
+   "grouping_reason": "Job block is fine, but Kerala 683572 is split from the address, and CONSULTANTS from the company name"
+  }
+ }
+}

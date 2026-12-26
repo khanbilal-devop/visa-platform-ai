@@ -1,0 +1,110 @@
+{
+ "poster": 10,
+ "poster_word_count": 46,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "Your (Build Your Future)",
+    "Future"
+   ],
+   "wrong_words": [
+    "{owv",
+    "Futute",
+    "alu"
+   ],
+   "order_score": 7,
+   "order_reason": "Top part is in order, but the three benefits are mixed line by line and Note comes before Build.",
+   "grouping_score": 5,
+   "grouping_reason": "Salary, duty and visa stay together, but the benefits, the note and the slogan are split up."
+  },
+  "B": {
+   "missed_words": [
+    "AED",
+    "FOOD",
+    "DUTY",
+    "VISA (label)",
+    "VISA (icon)",
+    "QUANTITY",
+    "02",
+    "PROFESSIONAL",
+    "STABLE",
+    "OPPORTUNITY (Stable Opportunity)",
+    "GROW",
+    "YOUR (Grow Your Career)",
+    "CAREER",
+    "Future",
+    "Note",
+    "This",
+    "work",
+    "is",
+    "of",
+    "hand",
+    "press",
+    "not",
+    "steam",
+    "press"
+   ],
+   "wrong_words": [
+    "ap",
+    "el",
+    "Ge",
+    "Foop",
+    "%",
+    "WZ",
+    "}»",
+    "cP",
+    "g",
+    "eS",
+    "a",
+    "ivi",
+    "Fulwre",
+    "yes",
+    "n",
+    "si"
+   ],
+   "order_score": 7,
+   "order_reason": "What it did read runs top to bottom, but junk and big gaps break the flow.",
+   "grouping_score": 5,
+   "grouping_reason": "Headline and salary hold together, but duty and visa lost their labels and the benefits are broken."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [
+    "DUBAÍ",
+    "nh"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster top to bottom; only the AED and VISA icon words land slightly late.",
+   "grouping_score": 9,
+   "grouping_reason": "Labels, values, benefits and note all stay together; only the icon words sit apart."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [
+    "ttl",
+    "ae",
+    "L",
+    "@"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly top to bottom, but the benefits are mixed line by line and IN DUBAI cuts into the note.",
+   "grouping_score": 6,
+   "grouping_reason": "Salary, duty, visa and quantity are fine, but the benefits, slogan and note are split."
+  },
+  "E": {
+   "missed_words": [
+    "AED",
+    "VISA (icon)",
+    "QUANTITY",
+    "02",
+    "STABLE",
+    "OPPORTUNITY (Stable Opportunity)"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "All the text it read is in the same order as the poster.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label, value, benefit and note it read stays together."
+  }
+ }
+}

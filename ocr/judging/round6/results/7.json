@@ -1,0 +1,141 @@
+{
+ "poster": 7,
+ "poster_word_count": 202,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "IFC",
+    "Integrated",
+    "Fiber",
+    "Cables",
+    "ONLINE",
+    "ZOOM",
+    "INTERVIEW"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Headline, then each job top to bottom, then the right column, same as the poster.",
+   "grouping_score": 10,
+   "grouping_reason": "Every job title sits with its salary, food and details."
+  },
+  "B": {
+   "missed_words": [
+    "Salary",
+    "Salary",
+    "Salary",
+    "Salary",
+    "SAR",
+    "2,650",
+    "SAR",
+    "2,250",
+    "SAR",
+    "2,250",
+    "SAR",
+    "2,000"
+   ],
+   "wrong_words": [
+    "SAhz6so",
+    "5ah3,250",
+    "S4h3250",
+    "Sahzooo",
+    "IItO",
+    "92311",
+    "gfc"
+   ],
+   "order_score": 5,
+   "order_reason": "Goes top to bottom but mixes the right column into the jobs, and some words land at the end.",
+   "grouping_score": 4,
+   "grouping_reason": "Salary, food and Exp are split from their jobs, and side box lines cut into job details."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [
+    "Mathahl",
+    "SEBML",
+    "AFC",
+    "SAR2 (extra 2)"
+   ],
+   "order_score": 6,
+   "order_reason": "Goes top to bottom but right column lines are mixed into the last three jobs.",
+   "grouping_score": 6,
+   "grouping_reason": "Title and salary stay together, but food is split off and side box lines are broken up."
+  },
+  "D": {
+   "missed_words": [
+    "PRODUCTION",
+    "PLANNER",
+    "Salary",
+    "Salary",
+    "Salary",
+    "Salary",
+    "Salary",
+    "Salary",
+    "SAR",
+    "3,500",
+    "3,750",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "SAR",
+    "2,250",
+    "2,400",
+    "SAR",
+    "2,000",
+    "2,250",
+    "Age",
+    "Good",
+    "English",
+    "Required",
+    "Transportation",
+    "Provided",
+    "by",
+    "The",
+    "ONLINE",
+    "ZOOM",
+    "INTERVIEW"
+   ],
+   "wrong_words": [
+    "4",
+    "oa",
+    "onbuc",
+    "AMIEL",
+    "Arvyfreryc",
+    "4",
+    "Axritwrny",
+    "J",
+    "jj",
+    "i",
+    "y",
+    "Ase",
+    "toa",
+    "Bae",
+    "om",
+    "mea"
+   ],
+   "order_score": 8,
+   "order_reason": "Jobs run top to bottom, then the right column; the logo comes late.",
+   "grouping_score": 6,
+   "grouping_reason": "Job details stay together, but one title and most salary parts are lost."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "酒炎机",
+    "CIFC"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly top to bottom, but right column boxes sit between jobs and some salaries come before titles.",
+   "grouping_score": 7,
+   "grouping_reason": "Blocks stay whole, but the Salary label is often after the amount or the salary sits apart from its title."
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{"poster": 15, "poster_word_count": 45, "scores": {
+"A": {"missed_words": [], "wrong_words": ["0", "I"], "order_score": 7, "order_reason": "Mostly right, but APPLY NOW / Join Our Team comes before the salary amount and benefits.", "grouping_score": 6, "grouping_reason": "The Salary label is split from QAR 2,500 by the apply lines; the rest stays together."},
+"B": {"missed_words": [], "wrong_words": [], "order_score": 7, "order_reason": "Good until the end, where the footer lines mix and a stray Salary lands last.", "grouping_score": 6, "grouping_reason": "Leave Salary is broken apart, and the two footer blocks are mixed together."},
+"C": {"missed_words": [], "wrong_words": [], "order_score": 10, "order_reason": "Same order as the poster from top to bottom.", "grouping_score": 10, "grouping_reason": "All labels sit with their values and the footer blocks stay whole."},
+"D": {"missed_words": [], "wrong_words": ["&amp;"], "order_score": 10, "order_reason": "Same order as the poster from top to bottom.", "grouping_score": 10, "grouping_reason": "All labels sit with their values and each benefit is on one line."},
+"E": {"missed_words": ["Salary", "Key", "Benefits"], "wrong_words": ["éz1", "B_", "=a", "Wi", "=<", "@", "y/", "NN", "SS"], "order_score": 8, "order_reason": "Follows the poster top to bottom, but the two footer blocks are mixed.", "grouping_score": 6, "grouping_reason": "QAR 2,500 has no Salary label, the benefits have no heading, and the footer blocks are mixed."}
+}}

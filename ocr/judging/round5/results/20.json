@@ -1,0 +1,154 @@
+{
+ "poster": 20,
+ "poster_word_count": 50,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "ADVT",
+    "Release",
+    "Date",
+    "SHM",
+    "1-12-2026",
+    "KAMAZ (on truck)"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Everything it read follows the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Every line and block stays together."
+  },
+  "B": {
+   "missed_words": [
+    "ADVT",
+    "Release",
+    "Date",
+    "SHM",
+    "1-12-2026",
+    "Urgently",
+    "Required",
+    "for",
+    "RUSSIA",
+    "Working",
+    "Video",
+    "Complete",
+    "Set",
+    "of",
+    "Documents",
+    "KAMAZ (on truck)",
+    "KAMAZ",
+    "Truck",
+    "Trailer",
+    "Driver",
+    "Road",
+    "Train",
+    "6",
+    "4",
+    "6",
+    "Attractive",
+    "Salary",
+    "80896",
+    "62645",
+    "SOC",
+    "SHELLA",
+    "OVERSEAS",
+    "Vyaparabhavan",
+    "Floor"
+   ],
+   "wrong_words": [
+    "KAR",
+    "ler",
+    "as",
+    "EWES",
+    "as",
+    "ee",
+    "%",
+    "Vi",
+    "bh",
+    "Fl",
+    "4",
+    "N",
+    "YOpIR",
+    "ORIEN",
+    "BSG",
+    "Hina",
+    "FOR",
+    "ww"
+   ],
+   "order_score": 3,
+   "order_reason": "Almost all main content is gone and the footer lines are out of order.",
+   "grouping_score": 3,
+   "grouping_reason": "Job, salary and phone are lost; address lines are mixed with email and licence."
+  },
+  "C": {
+   "missed_words": [
+    "ADVT",
+    "Release",
+    "Date",
+    "SHM",
+    "1-12-2026",
+    "KAMAZ (on truck)",
+    "II",
+    "cv4shella@gmail.com"
+   ],
+   "wrong_words": [
+    "ADU",
+    "Eeudube",
+    "Doie",
+    "DutlCLLULO",
+    "0-",
+    "KANVuA",
+    "Il",
+    "cvashella@gmail.com"
+   ],
+   "order_score": 7,
+   "order_reason": "Main part is in order, but the footer blocks are mixed up.",
+   "grouping_score": 7,
+   "grouping_reason": "Address is split by email and company name; CONSULTANTS is cut off from its name."
+  },
+  "D": {
+   "missed_words": [
+    "ADVT",
+    "Release",
+    "Date",
+    "Bldg"
+   ],
+   "wrong_words": [
+    "ADVI",
+    "Reledse",
+    "Dafe",
+    "BIdg"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster; only the company name at bottom left comes last.",
+   "grouping_score": 10,
+   "grouping_reason": "Every line and block stays together."
+  },
+  "E": {
+   "missed_words": [
+    "ADVT",
+    "Release",
+    "Date",
+    "SHM",
+    "1-12-2026"
+   ],
+   "wrong_words": [
+    "ADVI",
+    "Kelease",
+    "uge",
+    ">nm",
+    "1-12-2020",
+    "CBEEE",
+    "Srm",
+    "@",
+    "a",
+    "GCA",
+    "gs",
+    "5"
+   ],
+   "order_score": 7,
+   "order_reason": "Main part is in order, but the footer is mixed and junk sits in between.",
+   "grouping_score": 7,
+   "grouping_reason": "Address is split by email and company name; CONSULTANTS is cut off from its name."
+  }
+ }
+}

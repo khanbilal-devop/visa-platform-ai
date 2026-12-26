@@ -1,0 +1,113 @@
+{
+ "poster": 14,
+ "poster_word_count": 54,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "BARBER",
+    "SHOP"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Follows the poster from headline to notes and quantity.",
+   "grouping_score": 9,
+   "grouping_reason": "Labels and values stay together; only stray blank lines split a few pairs."
+  },
+  "B": {
+   "missed_words": [
+    "FOR",
+    "SAUDI",
+    "ARABIA",
+    "BARBER",
+    "SHOP",
+    "Indian",
+    "Experience",
+    "Barber",
+    "Salary",
+    "1,800",
+    "SAR",
+    "200",
+    "1,000",
+    "Age",
+    "Maximum",
+    "25",
+    "Years",
+    "Old",
+    "Sector",
+    "Riyadh",
+    "Required",
+    "Skill",
+    "Test",
+    "Required",
+    "Visa",
+    "Ready",
+    "Wakala",
+    "Ready",
+    "Selection",
+    "Notes",
+    "Qty",
+    "4"
+   ],
+   "wrong_words": [
+    "2",
+    "¥?",
+    "@",
+    "Lip",
+    "Ae",
+    "eRe",
+    "TH",
+    "Q",
+    "Ly",
+    "ita",
+    "Z",
+    "ie"
+   ],
+   "order_score": 4,
+   "order_reason": "The few lines found run roughly top to bottom, but most are gone and the two notes are swapped.",
+   "grouping_score": 2,
+   "grouping_reason": "Labels have lost their values and most groups are missing."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [
+    "2MW",
+    "UDENW",
+    "Barberx",
+    "E",
+    "Y"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly top to bottom, but the left box mixes with age and quantity cuts into the notes.",
+   "grouping_score": 7,
+   "grouping_reason": "Pay lines are intact, but age, the handsome barber line and the notes are split."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [
+    "我"
+   ],
+   "order_score": 8,
+   "order_reason": "Clear order, but quantity comes before the left side and the notes.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label stays with its value and each box is kept together."
+  },
+  "E": {
+   "missed_words": [
+    "BARBER",
+    "SHOP",
+    "1,000"
+   ],
+   "wrong_words": [
+    "@2A3",
+    "StToP",
+    "4P",
+    "[,OOO",
+    "BLZ"
+   ],
+   "order_score": 6,
+   "order_reason": "Generally top to bottom, but left and right boxes mix and Age and good land at the end.",
+   "grouping_score": 5,
+   "grouping_reason": "Salary and food are fine, but age, visa, handsome barber and notes are broken up."
+  }
+ }
+}

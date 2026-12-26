@@ -1,0 +1,78 @@
+{
+ "poster": 3,
+ "poster_word_count": 103,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "POSITION"
+   ],
+   "wrong_words": [
+    "POSISION",
+    "CENTRALY",
+    "WHATSON",
+    "401/7000-7022"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster; the logo text sits between the top line and the headline.",
+   "grouping_score": 9,
+   "grouping_reason": "Labels and values stay together, but an invented contact line splits the footer."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 9,
+   "order_reason": "Follows the poster; the logo text sits between the top line and the headline.",
+   "grouping_score": 8,
+   "grouping_reason": "Mostly together, but 'Month' is split from each salary and Contact / WhatsApp is split."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 9,
+   "order_reason": "Follows the poster; the logo text comes between the headline and company name.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label stays with its value and sections are kept together."
+  },
+  "D": {
+   "missed_words": [
+    "WE",
+    "ARE",
+    "HIRING"
+   ],
+   "wrong_words": [
+    "eee",
+    "f",
+    "WwW",
+    "W",
+    "F",
+    "A",
+    "Fe",
+    "FE",
+    "©)",
+    "(te))",
+    "@)",
+    "@Q",
+    "(9)"
+   ],
+   "order_score": 8,
+   "order_reason": "Details are in order, but the top is messy and the main headline is lost.",
+   "grouping_score": 8,
+   "grouping_reason": "Job details stay together, but headline junk is mixed into the logo text."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "co",
+    "E",
+    "E",
+    "companyi",
+    "I",
+    "a"
+   ],
+   "order_score": 7,
+   "order_reason": "Details are in order, but the logo text is mixed into the headline.",
+   "grouping_score": 7,
+   "grouping_reason": "Job details stay together, but 'We are hiring' and the logo name are both split up."
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "poster": 1,
+ "poster_word_count": 118,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 8,
+   "order_reason": "Follows the poster, but 'fire' and 'Ability' are pushed to the very end.",
+   "grouping_score": 8,
+   "grouping_reason": "Labels and values stay together, but two bullets lose a word and some lines are split."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [
+    "🌐",
+    "❑",
+    "🌐",
+    "☎",
+    "☎",
+    "☎",
+    "☎",
+    "☎"
+   ],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Job title, salary, quantity and every bullet stay whole."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [
+    "S"
+   ],
+   "order_score": 8,
+   "order_reason": "QTY: 1 comes after the skills heading instead of beside the location; the rest is right.",
+   "grouping_score": 8,
+   "grouping_reason": "QTY: 1 is cut off from the location and sits between the skills heading and its bullets."
+  },
+  "D": {
+   "missed_words": [
+    "QTY",
+    "1",
+    "Required",
+    "Qualifications",
+    "and",
+    "Skills"
+   ],
+   "wrong_words": [
+    "955",
+    "©",
+    "©",
+    "©",
+    "&",
+    "©",
+    "=)",
+    "Q",
+    "dah",
+    "w",
+    "©"
+   ],
+   "order_score": 9,
+   "order_reason": "Real text is in the right order, but junk marks break up the headline.",
+   "grouping_score": 8,
+   "grouping_reason": "Title, salary and bullets stay together, but the headline is split by junk and the skills heading is gone."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "SAUD",
+    "in"
+   ],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom.",
+   "grouping_score": 9,
+   "grouping_reason": "Nearly all groups are kept; only small breaks in Saudi Arabia and around the salary."
+  }
+ }
+}

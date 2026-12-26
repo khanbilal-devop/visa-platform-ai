@@ -1,0 +1,93 @@
+{
+ "poster": 2,
+ "poster_word_count": 54,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "BAHRAIN",
+    "FREE"
+   ],
+   "wrong_words": [
+    "E",
+    "BAFRAING",
+    "AFE"
+   ],
+   "order_score": 10,
+   "order_reason": "Follows the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label stays with its value and lines stay whole."
+  },
+  "B": {
+   "missed_words": [
+    "URGENTLY",
+    "REQUIRED",
+    "BAHRAIN",
+    "FRESH",
+    "RETURN",
+    "ONLINE",
+    "INTERVIEW",
+    "CATEGORY",
+    "MECHANICAL",
+    "ENGINE",
+    "NEGOTIABLE",
+    "BAHRAIN",
+    "HOURS",
+    "DAYS",
+    "A",
+    "WEEK",
+    "21-30",
+    "4",
+    "NOTE",
+    "2YEARS"
+   ],
+   "wrong_words": [
+    "p",
+    "BAHRAINE",
+    "AN",
+    "Vv",
+    "if",
+    "NICAL",
+    "NGIN",
+    "GINE",
+    "HE.",
+    "HOSOB",
+    "Re",
+    "Bs",
+    "y",
+    "yx",
+    "h\\",
+    "«5"
+   ],
+   "order_score": 6,
+   "order_reason": "What was read runs top to bottom, but the headline is gone and junk breaks the flow.",
+   "grouping_score": 3,
+   "grouping_reason": "Most labels have lost their values, such as Salary, Sector, Age and QTY."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [
+    "G"
+   ],
+   "order_score": 10,
+   "order_reason": "Follows the poster from top to bottom.",
+   "grouping_score": 9,
+   "grouping_reason": "Labels and values stay together; a stray G splits the free accommodation line."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 9,
+   "order_reason": "Same order as the poster, except the $ icon sign lands at the very end.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label stays with its value and lines stay whole."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Follows the poster from top to bottom.",
+   "grouping_score": 9,
+   "grouping_reason": "Labels and values stay together; 2YEARS is split from (RENEWABLE CONTRACT) by a line break."
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "poster": 10,
+ "poster_word_count": 46,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "AED",
+    "FOOD",
+    "DUTY",
+    "VISA",
+    "VISA",
+    "QUANTITY",
+    "02",
+    "PROFESSIONAL",
+    "STABLE",
+    "OPPORTUNITY",
+    "GROW",
+    "YOUR",
+    "CAREER",
+    "Future",
+    "Note",
+    "This",
+    "work",
+    "is",
+    "of",
+    "hand",
+    "press",
+    "not",
+    "steam",
+    "press"
+   ],
+   "wrong_words": [
+    "ap",
+    "el",
+    "Ge",
+    "Foop",
+    "%",
+    "WZ",
+    "cP",
+    "g",
+    "eS",
+    "a",
+    "ivi",
+    "Fulwre",
+    "yes",
+    "n",
+    "si"
+   ],
+   "order_score": 7,
+   "order_reason": "What it caught runs top to bottom, but big parts are missing and junk breaks it up.",
+   "grouping_score": 4,
+   "grouping_reason": "Salary stays near its value, but the duty and visa labels are gone and the benefits are broken."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [
+    "DUBAÍ",
+    "nh"
+   ],
+   "order_score": 10,
+   "order_reason": "Follows the poster from top to bottom and left to right.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label sits with its value and each benefit and the note stay whole."
+  },
+  "C": {
+   "missed_words": [
+    "Your",
+    "Future"
+   ],
+   "wrong_words": [
+    "{owv",
+    "Futute",
+    "alu"
+   ],
+   "order_score": 6,
+   "order_reason": "Top part is right, but the benefits and footer are mixed across columns.",
+   "grouping_score": 5,
+   "grouping_reason": "Labels stay near values, but the three benefits, the slogan and the note are split up."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [
+    "ttl",
+    "ae",
+    "L",
+    "@"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly right, but the benefits and footer are read across columns.",
+   "grouping_score": 5,
+   "grouping_reason": "Top labels stay near values, but the three benefits are split and IN DUBAI cuts the note in half."
+  },
+  "E": {
+   "missed_words": [
+    "AED",
+    "VISA",
+    "QUANTITY",
+    "02",
+    "STABLE",
+    "OPPORTUNITY"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "All the text it has follows the poster order.",
+   "grouping_score": 9,
+   "grouping_reason": "Labels and values stay together, but the quantity block and one benefit are missing."
+  }
+ }
+}

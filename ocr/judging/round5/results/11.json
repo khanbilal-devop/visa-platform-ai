@@ -1,0 +1,119 @@
+{
+ "poster": 11,
+ "poster_word_count": 60,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "المراعي",
+    "Almarai",
+    "OT"
+   ],
+   "wrong_words": [
+    "LledoJI",
+    "Almorq",
+    "0T"
+   ],
+   "order_score": 8,
+   "order_reason": "Top to bottom; the quantity and salary cut in before the basic English note, and the two terms columns are mixed row by row.",
+   "grouping_score": 7,
+   "grouping_reason": "Job, quantity and salary are close, but the date and the age line are split and the English note is cut off from the job title."
+  },
+  "B": {
+   "missed_words": [
+    "SAUDI",
+    "ARABIA",
+    "KSA",
+    "المراعي",
+    "Almarai",
+    "CLIENT",
+    "INTERVIEW",
+    "IN",
+    "DELHI",
+    "ON",
+    "23.12.2026",
+    "QTY",
+    "SALARY",
+    "OT",
+    "BASIC",
+    "ENGLISH",
+    "REQUIRED",
+    "TERMS",
+    "CONDITIONS",
+    "TERMS",
+    "CONDITIONS",
+    "08",
+    "HOURS",
+    "DUTY",
+    "OT",
+    "GULF",
+    "RETURN",
+    "HIGHLY",
+    "PREFERED",
+    "AGE",
+    "AGE",
+    "33",
+    "TO",
+    "46",
+    "YEARS",
+    "CANDIDATES",
+    "HAVING",
+    "05",
+    "06",
+    "YEARS",
+    "EXP",
+    "CONTRACT",
+    "PERIOD",
+    "02",
+    "YEARS"
+   ],
+   "wrong_words": [
+    "cn—i,o",
+    "JI",
+    "Axlirmmooarai",
+    "OTY"
+   ],
+   "order_score": 7,
+   "order_reason": "What it has runs top to bottom, but QTY comes before CATEGORY and big parts are missing.",
+   "grouping_score": 5,
+   "grouping_reason": "Trailer Driver, 200 and 1900 stay close, but the salary label, OT, country and all terms are gone."
+  },
+  "C": {
+   "missed_words": [
+    "المراعي"
+   ],
+   "wrong_words": [
+    "1",
+    "nobol"
+   ],
+   "order_score": 8,
+   "order_reason": "Follows the poster; the quantity and salary cut in before the basic English note, and terms columns alternate row by row.",
+   "grouping_score": 8,
+   "grouping_reason": "Lines stay whole and job, quantity and salary are close; the English note is apart from the job title and the terms columns are mixed."
+  },
+  "D": {
+   "missed_words": [
+    "المراعي",
+    "Almarai"
+   ],
+   "wrong_words": [],
+   "order_score": 9,
+   "order_reason": "Follows the poster from top to bottom; only the two terms columns alternate row by row.",
+   "grouping_score": 9,
+   "grouping_reason": "Job title, English note, quantity and salary stay together and lines are whole; only the two terms lists are mixed."
+  },
+  "E": {
+   "missed_words": [
+    "المراعي",
+    "02"
+   ],
+   "wrong_words": [
+    "LCYOJI",
+    "O2"
+   ],
+   "order_score": 8,
+   "order_reason": "Mostly right; CATEGORY comes after QTY and SALARY, and the quantity and salary cut in before the English note.",
+   "grouping_score": 9,
+   "grouping_reason": "Driver, 200 and 1900+OT share a line and each terms list stays whole; the English note is slightly apart from the job title."
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{"poster": 1, "poster_word_count": 119, "scores": {
+"A": {"missed_words": [], "wrong_words": ["🌐", "❑", "☎"], "order_score": 10, "order_reason": "Same order as the poster from top to bottom.", "grouping_score": 10, "grouping_reason": "Titles, labels, values and bullets all stay together."},
+"B": {"missed_words": [], "wrong_words": [], "order_score": 8, "order_reason": "Good order, but 'fire' and 'Ability' are moved to the very end.", "grouping_score": 7, "grouping_reason": "Two bullets lost a word to the end, and some lines are split."},
+"C": {"missed_words": ["SAUDI (headline)"], "wrong_words": ["SAUD", "in (stray, before QTY)"], "order_score": 10, "order_reason": "Same order as the poster from top to bottom.", "grouping_score": 9, "grouping_reason": "Groups hold well, with small breaks in the headline and between Salary and its value."},
+"D": {"missed_words": ["QTY", "1", "Required", "Qualifications", "and", "Skills"], "wrong_words": ["(955", "©", "& (stray)", "=)", "Q", "dah", "w"], "order_score": 9, "order_reason": "Order matches the poster, but junk marks cut into the headline.", "grouping_score": 8, "grouping_reason": "Most groups hold, but junk splits the headline and the bullets lost their heading."},
+"E": {"missed_words": [], "wrong_words": ["S (stray, before SAR)"], "order_score": 8, "order_reason": "Good order, but QTY: 1 comes after the salary and skills heading.", "grouping_score": 8, "grouping_reason": "Most groups hold, but QTY: 1 is away from the location and sits between the skills heading and its list."}
+}}

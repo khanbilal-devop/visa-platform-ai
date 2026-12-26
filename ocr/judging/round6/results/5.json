@@ -1,0 +1,108 @@
+{
+ "poster": 5,
+ "poster_word_count": 87,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [
+    "MOD"
+   ],
+   "order_score": 10,
+   "order_reason": "Follows the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label stays with its value and lines are whole."
+  },
+  "B": {
+   "missed_words": [
+    "مؤسسة",
+    "شروق",
+    "الخليج",
+    "للنقليات"
+   ],
+   "wrong_words": [
+    "000",
+    "olliil",
+    "ZuliJl",
+    "Sgpi",
+    "duwgo",
+    "uoe",
+    "I"
+   ],
+   "order_score": 8,
+   "order_reason": "Logo word TRANSPORT lands in the middle of WE ARE HIRING; the rest is in order.",
+   "grouping_score": 8,
+   "grouping_reason": "Logo name and the WE ARE HIRING headline are split and mixed; details are kept together."
+  },
+  "C": {
+   "missed_words": [
+    "مؤسسة",
+    "شروق",
+    "الخليج",
+    "للنقليات",
+    "Today"
+   ],
+   "wrong_words": [
+    "oulii",
+    "@4LEJI",
+    "&gxi",
+    "duulwgo",
+    "Todayl"
+   ],
+   "order_score": 8,
+   "order_reason": "Good order, but Trip from the salary line is at the very end.",
+   "grouping_score": 7,
+   "grouping_reason": "Salary line is broken up and loses Trip; a few other lines are split."
+  },
+  "D": {
+   "missed_words": [
+    "TRANSPORT (logo)",
+    "WE",
+    "ARE",
+    "Shurooq (company name line)",
+    "مؤسسة",
+    "شروق",
+    "الخليج",
+    "للنقليات",
+    "RETURN",
+    "TRAILER (job title)",
+    "DRIVER",
+    "Taqamul"
+   ],
+   "wrong_words": [
+    "Shuroog",
+    "OW",
+    "auld!",
+    "Bow",
+    "duuwg0",
+    "G",
+    "G",
+    "G",
+    "Tagamut",
+    "e)"
+   ],
+   "order_score": 9,
+   "order_reason": "What was read is in the right order, with gaps in the headline and job title.",
+   "grouping_score": 8,
+   "grouping_reason": "Detail lines are whole, but the job title is gone and the headline and logo name are cut."
+  },
+  "E": {
+   "missed_words": [
+    "REQUIREMENT",
+    "Naqal (first mention)",
+    "مؤسسة",
+    "شروق",
+    "الخليج",
+    "للنقليات"
+   ],
+   "wrong_words": [
+    "REOUIREMENT",
+    "Nagal",
+    "0000"
+   ],
+   "order_score": 10,
+   "order_reason": "Follows the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label stays with its value and lines are whole."
+  }
+ }
+}

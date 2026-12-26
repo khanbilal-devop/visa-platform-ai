@@ -1,0 +1,108 @@
+{
+ "poster": 10,
+ "poster_word_count": 46,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "AED",
+    "FOOD",
+    "DUTY",
+    "VISA",
+    "VISA",
+    "QUANTITY",
+    "02",
+    "PROFESSIONAL",
+    "STABLE",
+    "OPPORTUNITY",
+    "GROW",
+    "YOUR",
+    "CAREER",
+    "Future",
+    "Note",
+    "This",
+    "work",
+    "is",
+    "of",
+    "hand",
+    "press",
+    "not",
+    "steam",
+    "press"
+   ],
+   "wrong_words": [
+    "ap",
+    "el",
+    "Ge",
+    "Foop",
+    "WZ",
+    "cP",
+    "g",
+    "eS",
+    "a",
+    "ivi",
+    "Fulwre",
+    "yes",
+    "n",
+    "si"
+   ],
+   "order_score": 6,
+   "order_reason": "What it read runs top to bottom, but big parts are missing and junk sits in between.",
+   "grouping_score": 4,
+   "grouping_reason": "Salary is near its value, but the duty, visa and quantity labels are gone and junk breaks up lines."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [
+    "DUBAÍ",
+    "nh"
+   ],
+   "order_score": 10,
+   "order_reason": "Follows the poster from top to bottom; only icon text shifts slightly.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label sits with its value and each block stays whole."
+  },
+  "C": {
+   "missed_words": [
+    "AED",
+    "VISA",
+    "QUANTITY",
+    "02",
+    "STABLE",
+    "OPPORTUNITY"
+   ],
+   "wrong_words": [],
+   "order_score": 9,
+   "order_reason": "Right order all the way, but some blocks are skipped.",
+   "grouping_score": 9,
+   "grouping_reason": "Labels stay with values and blocks stay whole; a few blocks are missing."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [
+    "ttl",
+    "ae",
+    "L",
+    "@"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly top to bottom, but the three-column row is read across and the note mixes with the footer.",
+   "grouping_score": 6,
+   "grouping_reason": "Labels and values are close, but the three benefit blocks and the note are split up."
+  },
+  "E": {
+   "missed_words": [
+    "Your",
+    "Future"
+   ],
+   "wrong_words": [
+    "{owv",
+    "Futute",
+    "alu"
+   ],
+   "order_score": 6,
+   "order_reason": "Good at the top, but the benefit row is read across and the footer is mixed with the note.",
+   "grouping_score": 5,
+   "grouping_reason": "Labels and values are close, but benefit blocks, the note and the footer slogan are split up."
+  }
+ }
+}

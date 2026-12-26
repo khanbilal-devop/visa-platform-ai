@@ -1,0 +1,76 @@
+{
+ "poster": 19,
+ "poster_word_count": 74,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "al",
+    "SAUDI",
+    "ARABIA"
+   ],
+   "wrong_words": [
+    "a)",
+    "j",
+    "©",
+    "@",
+    "@",
+    "@",
+    "=",
+    "228)",
+    "Ley",
+    "(md)"
+   ],
+   "order_score": 8,
+   "order_reason": "Top to bottom is right, but the two requirement columns are mixed line by line.",
+   "grouping_score": 7,
+   "grouping_reason": "Jobs and salaries stay together, but age and duty hours are mixed and the country is gone from the headline."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster.",
+   "grouping_score": 10,
+   "grouping_reason": "Every job, salary and requirement stays together."
+  },
+  "C": {
+   "missed_words": [
+    "al",
+    "zayer"
+   ],
+   "wrong_words": [
+    "a",
+    "zager",
+    "DO",
+    "D"
+   ],
+   "order_score": 8,
+   "order_reason": "Good order, but the two requirement columns are mixed.",
+   "grouping_score": 7,
+   "grouping_reason": "Job blocks are fine, but age and duty hours are split up with junk between them."
+  },
+  "D": {
+   "missed_words": [
+    "zaki",
+    "al"
+   ],
+   "wrong_words": [
+    "zakia"
+   ],
+   "order_score": 10,
+   "order_reason": "Same order as the poster.",
+   "grouping_score": 10,
+   "grouping_reason": "Every job, salary and requirement stays together."
+  },
+  "E": {
+   "missed_words": [
+    "al"
+   ],
+   "wrong_words": [],
+   "order_score": 8,
+   "order_reason": "Good order, but the two requirement columns are mixed.",
+   "grouping_score": 7,
+   "grouping_reason": "Salary, total and licence lines are broken up, and age and duty hours are mixed."
+  }
+ }
+}

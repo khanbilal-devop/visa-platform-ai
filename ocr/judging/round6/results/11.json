@@ -1,0 +1,118 @@
+{
+ "poster": 11,
+ "poster_word_count": 59,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "SAUDI",
+    "ARABIA",
+    "KSA",
+    "المراعي",
+    "Almarai",
+    "CLIENT",
+    "INTERVIEW",
+    "IN",
+    "DELHI",
+    "ON",
+    "23.12.2026",
+    "QTY",
+    "SALARY",
+    "OT",
+    "BASIC",
+    "ENGLISH",
+    "REQUIRED",
+    "TERMS",
+    "CONDITIONS",
+    "08",
+    "HOURS",
+    "DUTY",
+    "OT",
+    "AGE",
+    "AGE",
+    "33",
+    "TO",
+    "46",
+    "YEARS",
+    "CONTRACT",
+    "PERIOD",
+    "02",
+    "YEARS",
+    "TERMS",
+    "CONDITIONS",
+    "GULF",
+    "RETURN",
+    "HIGHLY",
+    "PREFERED",
+    "CANDIDATES",
+    "HAVING",
+    "05-06",
+    "YEARS",
+    "EXP"
+   ],
+   "wrong_words": [
+    "cn—i,o",
+    "JI",
+    "Axlirmmooarai",
+    "OTY"
+   ],
+   "order_score": 7,
+   "order_reason": "What it read runs top to bottom, but QTY comes before CATEGORY and the lower part is absent.",
+   "grouping_score": 4,
+   "grouping_reason": "Job title, 200 and 1900 stay near each other, but the salary label, OT and all the terms are gone."
+  },
+  "B": {
+   "missed_words": [
+    "المراعي",
+    "Almarai",
+    "OT (after 1900+)"
+   ],
+   "wrong_words": [
+    "LledoJI",
+    "Almorq",
+    "1900+0T"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster; only the basic English note comes after the quantity and salary.",
+   "grouping_score": 7,
+   "grouping_reason": "Date and age line are split, the English note is cut from the job title, and the two terms columns are mixed."
+  },
+  "C": {
+   "missed_words": [
+    "المراعي",
+    "Almarai"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom, left to right.",
+   "grouping_score": 8,
+   "grouping_reason": "Job, note, quantity and salary stay together; the two terms columns are mixed row by row."
+  },
+  "D": {
+   "missed_words": [
+    "المراعي",
+    "02 (contract period)"
+   ],
+   "wrong_words": [
+    "LCYOJI",
+    "O2"
+   ],
+   "order_score": 8,
+   "order_reason": "Good order, but CATEGORY comes after SALARY and the English note comes after the salary.",
+   "grouping_score": 9,
+   "grouping_reason": "Job, quantity and salary share a line and each terms column stays whole; the English note is slightly apart."
+  },
+  "E": {
+   "missed_words": [
+    "المراعي"
+   ],
+   "wrong_words": [
+    "1",
+    "nobol"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster; only the basic English note comes after the quantity and salary.",
+   "grouping_score": 7,
+   "grouping_reason": "Company name is split over lines, the English note is cut from the job title, and the two terms columns are mixed."
+  }
+ }
+}

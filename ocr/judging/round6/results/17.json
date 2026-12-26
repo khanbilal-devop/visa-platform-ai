@@ -1,0 +1,102 @@
+{
+ "poster": 17,
+ "poster_word_count": 42,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "MEDLOG",
+    "URGENT",
+    "TRAILER",
+    "MEDLOG (truck cab)",
+    "MEDLOG (container)"
+   ],
+   "wrong_words": [
+    "MZDLOG",
+    "URCENT",
+    "IRAILER",
+    "MzdloG",
+    "Nzaloe"
+   ],
+   "order_score": 8,
+   "order_reason": "Mostly top to bottom, but the headline and logo lines are mixed and truck text cuts in.",
+   "grouping_score": 7,
+   "grouping_reason": "Logo is split from its tagline, Urgent Hiring from For Saudi Arabia, and truck text cuts into the salary block."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [
+    "ont",
+    "ANe"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster top to bottom, with truck text dropped between sections.",
+   "grouping_score": 9,
+   "grouping_reason": "All blocks stay together; only truck words and small junk sit between Requirements and its items."
+  },
+  "C": {
+   "missed_words": [
+    "MEDLOG (truck cab)",
+    "MEDLOG (container)",
+    "VOLVO"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Headline first, then every section in poster order.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label, value and block stays together."
+  },
+  "D": {
+   "missed_words": [
+    "DRIVER",
+    "MEDLOG (container)"
+   ],
+   "wrong_words": [
+    "DRVER",
+    "a",
+    "IEOLOG",
+    "MMING",
+    "à"
+   ],
+   "order_score": 8,
+   "order_reason": "Mostly in poster order, but the logo splits the headline and truck text cuts in.",
+   "grouping_score": 6,
+   "grouping_reason": "Headline, salary block and accommodation line are each split by other text or junk."
+  },
+  "E": {
+   "missed_words": [
+    "Transport",
+    "Logistics",
+    "DRIVER",
+    "SAR",
+    "1600",
+    "200",
+    "Requirements",
+    "NAQAL",
+    "SHAKEEL",
+    "REQUIRED",
+    "MEDLOG (truck cab)",
+    "MEDLOG (container)",
+    "VOLVO"
+   ],
+   "wrong_words": [
+    "y",
+    "F",
+    "a",
+    "S",
+    "fe",
+    "y",
+    "pee",
+    "ae",
+    "0",
+    "RE",
+    "FOL",
+    "JIRED",
+    "ra"
+   ],
+   "order_score": 8,
+   "order_reason": "What was read is in poster order, but junk and gaps break the flow.",
+   "grouping_score": 5,
+   "grouping_reason": "Salary has no amount, food has no number, and the job title and license lines are incomplete."
+  }
+ }
+}

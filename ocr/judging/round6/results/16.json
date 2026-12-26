@@ -1,0 +1,71 @@
+{
+ "poster": 16,
+ "poster_word_count": 53,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [
+    "32e88"
+   ],
+   "order_score": 7,
+   "order_reason": "Top and notes are in order, but the two detail columns are mixed line by line.",
+   "grouping_score": 4,
+   "grouping_reason": "Salary, Qty, Sector and Age are split from their values, and the food line is broken up."
+  },
+  "B": {
+   "missed_words": [
+    "SAUDI"
+   ],
+   "wrong_words": [
+    "n",
+    "SAUD",
+    "ai",
+    "o"
+   ],
+   "order_score": 7,
+   "order_reason": "Top and notes are in order, but the two detail columns are mixed.",
+   "grouping_score": 5,
+   "grouping_reason": "Age stays with its value, but Salary, Qty and Sector are split and the food line is broken up."
+  },
+  "C": {
+   "missed_words": [
+    "REQUIRED (headline)",
+    "ARABIA",
+    "RETURN",
+    "CATEGORY",
+    "QTY",
+    "NOTE"
+   ],
+   "wrong_words": [
+    "4",
+    "J",
+    "ARABIAGS",
+    "e"
+   ],
+   "order_score": 7,
+   "order_reason": "Goes top to bottom, but the two detail columns are read straight across.",
+   "grouping_score": 5,
+   "grouping_reason": "Salary is next to its value, but Sector and Age are mixed with the food line and 1 has no label."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [
+    "amp"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster, only the food block comes before Age.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label is with its value and the food line is whole."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "N"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly in order, but Qty comes before Salary and the food block before Sector.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label is with its value and the food line is whole."
+  }
+ }
+}

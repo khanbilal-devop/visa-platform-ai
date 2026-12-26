@@ -1,0 +1,73 @@
+{
+ "poster": 4,
+ "poster_word_count": 84,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "REQUIRED"
+   ],
+   "wrong_words": [
+    "REOUIRED"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster; the logo text only sits between the top line and the headline.",
+   "grouping_score": 10,
+   "grouping_reason": "All labels, values and lines stay together."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [
+    "coo"
+   ],
+   "order_score": 7,
+   "order_reason": "Logo text is mixed into the headline, the rest is in order.",
+   "grouping_score": 7,
+   "grouping_reason": "WE ARE is cut off from HIRING, and REPUTED COMPANY from IN SAUDI ARABIA."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [
+    "&amp;"
+   ],
+   "order_score": 9,
+   "order_reason": "Main text is in perfect order; the top right logo text comes last.",
+   "grouping_score": 10,
+   "grouping_reason": "Headline, labels, values and logo text all stay together."
+  },
+  "D": {
+   "missed_words": [
+    "WE",
+    "ARE",
+    "IN",
+    "SAUDI",
+    "ARABIA",
+    "Salary"
+   ],
+   "wrong_words": [
+    "uy",
+    "WX.",
+    "saiary",
+    "('e))",
+    "@)",
+    "0)",
+    "(23)"
+   ],
+   "order_score": 8,
+   "order_reason": "Order is right, but part of the headline and logo text is gone and junk sits at the top.",
+   "grouping_score": 8,
+   "grouping_reason": "Details stay together, but the headline and logo text are broken by missing words."
+  },
+  "E": {
+   "missed_words": [
+    "1100"
+   ],
+   "wrong_words": [
+    "I100"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster; the logo text only sits between the top line and the headline.",
+   "grouping_score": 9,
+   "grouping_reason": "Labels and values stay together; a few lines are split, like 9 Hours and Overtime."
+  }
+ }
+}

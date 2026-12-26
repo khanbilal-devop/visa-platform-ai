@@ -1,0 +1,74 @@
+{
+ "poster": 19,
+ "poster_word_count": 74,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "al"
+   ],
+   "wrong_words": [
+    "zakia"
+   ],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Each job keeps its salary, total and notes, and both requirements stay whole."
+  },
+  "B": {
+   "missed_words": [
+    "al",
+    "Saudi",
+    "Arabia"
+   ],
+   "wrong_words": [
+    "a)",
+    "j",
+    "©",
+    "@",
+    "@",
+    "@",
+    "228)",
+    "Ley",
+    "(md)"
+   ],
+   "order_score": 8,
+   "order_reason": "Mostly right order, but the two requirement boxes are read across each other.",
+   "grouping_score": 7,
+   "grouping_reason": "Jobs and salaries stay together, but age and duty hours are mixed and junk sits between words."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Each job keeps its details, and both requirements stay whole."
+  },
+  "D": {
+   "missed_words": [
+    "al"
+   ],
+   "wrong_words": [],
+   "order_score": 9,
+   "order_reason": "Right order except the two requirement boxes are read across each other.",
+   "grouping_score": 7,
+   "grouping_reason": "Age below is split from 40 years, and salary and total lines are broken into pieces."
+  },
+  "E": {
+   "missed_words": [
+    "al",
+    "zayer"
+   ],
+   "wrong_words": [
+    "a",
+    "zager",
+    "DO",
+    "D"
+   ],
+   "order_score": 9,
+   "order_reason": "Right order except the two requirement boxes are read across each other.",
+   "grouping_score": 8,
+   "grouping_reason": "Jobs stay whole, but age below is split from 40 years and duty hours from days a week."
+  }
+ }
+}

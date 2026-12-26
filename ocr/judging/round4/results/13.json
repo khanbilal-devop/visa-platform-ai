@@ -1,0 +1,65 @@
+{
+ "poster": 13,
+ "poster_word_count": 82,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 7,
+   "order_reason": "Mostly right, but the Storekeeper title comes before Safety Officer and far ahead of its own details.",
+   "grouping_score": 6,
+   "grouping_reason": "Safety Officer block is whole, but the Storekeeper title is cut off from its qualification, experience and salary."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 6,
+   "order_reason": "Goes top to bottom, but reads across both job cards, so the two jobs are mixed line by line.",
+   "grouping_score": 4,
+   "grouping_reason": "Labels and values are split and the two jobs are interleaved, so it is hard to tell which value belongs to which job."
+  },
+  "C": {
+   "missed_words": [
+    "Salary",
+    "Key",
+    "Benefits",
+    "Salary",
+    "Key",
+    "Benefits"
+   ],
+   "wrong_words": [
+    "~~",
+    "a",
+    "¥",
+    "<",
+    "<",
+    "es",
+    "¥",
+    "<",
+    "p7"
+   ],
+   "order_score": 6,
+   "order_reason": "Each job reads in order, but Doha, Qatar and the intro line come after the whole Safety Officer block.",
+   "grouping_score": 7,
+   "grouping_reason": "Each job stays with its own details, but the Salary and Key Benefits labels are gone and the intro sits inside the jobs."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster: headline, place, intro, then each job card top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Each job title stays with its own qualification, experience, salary and benefits."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "="
+   ],
+   "order_score": 5,
+   "order_reason": "Reads across both job cards, and Key, Key and Salary are dumped at the end.",
+   "grouping_score": 3,
+   "grouping_reason": "The two jobs are interleaved, labels are split from values, and Key Benefits and Leave Salary are broken apart."
+  }
+ }
+}

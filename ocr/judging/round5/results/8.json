@@ -1,0 +1,129 @@
+{
+ "poster": 8,
+ "poster_word_count": 92,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "04"
+   ],
+   "wrong_words": [
+    "O4"
+   ],
+   "order_score": 7,
+   "order_reason": "Sections run top to bottom, but DUBAI comes before BUILD YOUR CAREER IN, duty before salary, and GROW YOUR before SAFE & SECURE.",
+   "grouping_score": 9,
+   "grouping_reason": "Every label sits with its value and jobs stay whole; only the headline line is mixed."
+  },
+  "B": {
+   "missed_words": [
+    "DUBAI",
+    "Better",
+    "Opportunities",
+    "Brighter",
+    "Future",
+    "ELECTRICIAN",
+    "QTY",
+    "5",
+    "COMPANY",
+    "PLUMBER",
+    "QTY",
+    "5",
+    "ACCOMMODATION",
+    "COMPANY",
+    "QTY",
+    "5",
+    "COMPANY",
+    "1,800",
+    "DUBAI",
+    "UAE",
+    "DIRECT",
+    "COMPANY"
+   ],
+   "wrong_words": [
+    "L}",
+    "A)",
+    "MPANY",
+    "4",
+    "ai",
+    "ree]",
+    "SE",
+    "umsen",
+    "om",
+    "e",
+    "@S",
+    "accommovarion",
+    "i",
+    "OMPANY",
+    "md",
+    "aa)",
+    "em",
+    "ory,",
+    "Atami",
+    "e",
+    "O)",
+    "OMPANY",
+    "@@e",
+    "@@X",
+    "§W",
+    "A",
+    "1 1,000",
+    "wi",
+    "sf"
+   ],
+   "order_score": 5,
+   "order_reason": "Roughly top to bottom, but the first job is out of order and junk breaks the flow.",
+   "grouping_score": 4,
+   "grouping_reason": "Two job titles are gone, so their details have no owner, and columns are merged across rows."
+  },
+  "C": {
+   "missed_words": [
+    "Opportunities",
+    "Brighter",
+    "Future"
+   ],
+   "wrong_words": [
+    "B",
+    "Orgagunities",
+    "Futwre"
+   ],
+   "order_score": 7,
+   "order_reason": "Top to bottom overall, but FABRICATOR comes after QTY and the top slogan lands at the end.",
+   "grouping_score": 4,
+   "grouping_reason": "Jobs stay in their own blocks, but labels are split from values and columns are mixed line by line."
+  },
+  "D": {
+   "missed_words": [
+    "Opportunities",
+    "Brighter",
+    "DUBAI",
+    "Future",
+    "COMPANY"
+   ],
+   "wrong_words": [
+    "Breceredae",
+    "Pprigitr",
+    "DUBA",
+    "PFibure",
+    "Cop",
+    "Sop",
+    "Gop",
+    "DIRECTCOM"
+   ],
+   "order_score": 6,
+   "order_reason": "Top to bottom overall, but slogan junk cuts into the headline and QTY splits DUCT FABRICATOR.",
+   "grouping_score": 4,
+   "grouping_reason": "Jobs stay in their own blocks, but labels are split from values and columns are mixed line by line."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "SHEFFET",
+    "PUNCH"
+   ],
+   "order_score": 10,
+   "order_reason": "Follows the poster from headline to footer, left to right.",
+   "grouping_score": 10,
+   "grouping_reason": "Each job, label and value stay together."
+  }
+ }
+}

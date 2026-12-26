@@ -1,0 +1,143 @@
+{
+ "poster": 7,
+ "poster_word_count": 202,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [
+    "酒炎机",
+    "CIFC"
+   ],
+   "order_score": 6,
+   "order_reason": "Mostly top to bottom, but salaries often come before the job title and side boxes cut in between jobs.",
+   "grouping_score": 6,
+   "grouping_reason": "Job details stay together, but some salaries are split from their title and the Salary label sometimes comes after the amount."
+  },
+  "B": {
+   "missed_words": [
+    "IFC",
+    "Integrated",
+    "Fiber",
+    "Cables",
+    "ONLINE",
+    "ZOOM",
+    "INTERVIEW"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Headline, then each job in turn, then requirements and benefits, just like the poster.",
+   "grouping_score": 10,
+   "grouping_reason": "Every job title, salary and detail stays together, and so do the side boxes."
+  },
+  "C": {
+   "missed_words": [
+    "Salary",
+    "Salary",
+    "Salary",
+    "Salary",
+    "SAR",
+    "2,650",
+    "SAR",
+    "2,250",
+    "SAR",
+    "2,250",
+    "SAR",
+    "2,000"
+   ],
+   "wrong_words": [
+    "SAhz6so",
+    "5ah3,250",
+    "S4h3250",
+    "Sahzooo",
+    "IItO",
+    "92311",
+    "gfc"
+   ],
+   "order_score": 4,
+   "order_reason": "Roughly top to bottom, but side box lines are mixed into the jobs and stray words land at the end.",
+   "grouping_score": 4,
+   "grouping_reason": "Salary, food and side box lines are mixed into job details, and some Exp words are cut off."
+  },
+  "D": {
+   "missed_words": [
+    "PRODUCTION",
+    "PLANNER",
+    "Salary",
+    "Salary",
+    "Salary",
+    "Salary",
+    "Salary",
+    "Salary",
+    "SAR",
+    "3,500",
+    "3,750",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "SAR",
+    "2,250",
+    "2,400",
+    "SAR",
+    "2,000",
+    "2,250",
+    "Age",
+    "Good",
+    "English",
+    "Required",
+    "Transportation",
+    "Provided",
+    "by",
+    "The",
+    "ONLINE",
+    "ZOOM",
+    "INTERVIEW"
+   ],
+   "wrong_words": [
+    "4",
+    "oa",
+    "onbuc",
+    "AMIEL",
+    "Arvyfreryc",
+    "w",
+    "4",
+    "Axritwrny",
+    "J",
+    "w",
+    "jj",
+    "i",
+    "y",
+    "Ase",
+    "toa",
+    "Bae",
+    "om",
+    "mea"
+   ],
+   "order_score": 7,
+   "order_reason": "Jobs run in the right order, but the company name comes late and junk breaks up the start and end.",
+   "grouping_score": 5,
+   "grouping_reason": "Job details stay together, but the first job has no title and half the salaries are lost."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "Mathahl",
+    "SEBML",
+    "AFC",
+    "SAR2"
+   ],
+   "order_score": 6,
+   "order_reason": "Jobs follow top to bottom, but side box lines cut into the middle of several jobs.",
+   "grouping_score": 6,
+   "grouping_reason": "Titles and salaries stay together, but food pay is split off and the side boxes are broken up inside jobs."
+  }
+ }
+}

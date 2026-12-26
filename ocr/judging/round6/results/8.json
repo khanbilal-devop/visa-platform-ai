@@ -1,0 +1,130 @@
+{
+ "poster": 8,
+ "poster_word_count": 92,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [
+    "SHEFFET",
+    "PUNCH"
+   ],
+   "order_score": 10,
+   "order_reason": "Follows the poster from headline to footer.",
+   "grouping_score": 10,
+   "grouping_reason": "Every job, label and value stays together."
+  },
+  "B": {
+   "missed_words": [
+    "04"
+   ],
+   "wrong_words": [
+    "O4"
+   ],
+   "order_score": 7,
+   "order_reason": "Slogan comes first, DUBAI is before BUILD YOUR CAREER IN, duty is before salary, and GROW YOUR CAREER is before SAFE & SECURE.",
+   "grouping_score": 9,
+   "grouping_reason": "Labels stay with their values; only the headline words are swapped."
+  },
+  "C": {
+   "missed_words": [
+    "Opportunities",
+    "Brighter",
+    "Future"
+   ],
+   "wrong_words": [
+    "Orgagunities",
+    "Futwre",
+    "B"
+   ],
+   "order_score": 6,
+   "order_reason": "Sections are in order, but columns are read straight across and the slogan is at the end.",
+   "grouping_score": 4,
+   "grouping_reason": "Labels are split from values, and AED 1,400 + is cut off from OVERTIME; DUCT and FABRICATOR are split by QTY."
+  },
+  "D": {
+   "missed_words": [
+    "Opportunities",
+    "Brighter",
+    "Future",
+    "DUBAI",
+    "COMPANY"
+   ],
+   "wrong_words": [
+    "Breceredae",
+    "Pprigitr",
+    "DUBA",
+    "PFibure",
+    "Cop",
+    "Sop",
+    "Gop",
+    "DIRECTCOM"
+   ],
+   "order_score": 6,
+   "order_reason": "Sections are in order, but columns are read straight across and slogan junk breaks up the headline.",
+   "grouping_score": 4,
+   "grouping_reason": "Labels are split from values, and AED 1,400 + is cut off from OVERTIME; DUCT and FABRICATOR are split by QTY."
+  },
+  "E": {
+   "missed_words": [
+    "DUBAI",
+    "Better",
+    "Opportunities",
+    "Brighter",
+    "Future",
+    "ELECTRICIAN",
+    "QTY",
+    "5",
+    "COMPANY",
+    "PLUMBER",
+    "QTY",
+    "5",
+    "ACCOMMODATION",
+    "COMPANY",
+    "QTY",
+    "5",
+    "COMPANY",
+    "1,800",
+    "DUBAI",
+    "UAE",
+    "DIRECT",
+    "COMPANY"
+   ],
+   "wrong_words": [
+    "L}",
+    "A)",
+    "MPANY",
+    "4",
+    "ai",
+    "ree]",
+    "SE",
+    "umsen",
+    "om",
+    "e",
+    "@S",
+    "accommovarion",
+    "i",
+    "OMPANY",
+    "md",
+    "aa)",
+    "em",
+    "ory",
+    "Atami",
+    "e",
+    "O)",
+    "OMPANY",
+    "@@e",
+    "@@X",
+    "§W",
+    "A",
+    "1",
+    "1,000",
+    "wi",
+    "sf"
+   ],
+   "order_score": 5,
+   "order_reason": "Main sections run top to bottom, but the first job is out of order and rows are read across columns.",
+   "grouping_score": 4,
+   "grouping_reason": "Two job titles are gone, so pay details have no job, and labels are mixed across columns with junk."
+  }
+ }
+}

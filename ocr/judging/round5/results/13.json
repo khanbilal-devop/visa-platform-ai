@@ -1,0 +1,63 @@
+{
+ "poster": 13,
+ "poster_word_count": 83,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 4,
+   "order_reason": "Top is right, but the two job columns are mixed line by line and Key, Key, Salary fall to the end.",
+   "grouping_score": 3,
+   "grouping_reason": "Labels and values of both jobs are mixed, and Key is split from Benefits."
+  },
+  "B": {
+   "missed_words": [
+    "Salary",
+    "Key",
+    "Benefits",
+    "Salary",
+    "Key",
+    "Benefits"
+   ],
+   "wrong_words": [
+    "~~",
+    "a",
+    "¥",
+    "<",
+    "<",
+    "es",
+    "¥",
+    "<",
+    "p7"
+   ],
+   "order_score": 6,
+   "order_reason": "Each job reads in order, but Doha, Qatar and the intro line come after the first job.",
+   "grouping_score": 7,
+   "grouping_reason": "Each job stays with its own details, but the pay has no Salary label and the place is cut off from the headline."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 5,
+   "order_reason": "Top is right, but the two job columns are mixed line by line.",
+   "grouping_score": 4,
+   "grouping_reason": "Lines are whole, but job titles, labels and values of the two jobs are mixed together."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster: headline, first job, then second job.",
+   "grouping_score": 10,
+   "grouping_reason": "Each job stays with its own details, pay and benefits."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 7,
+   "order_reason": "Mostly right, but Storekeeper comes before Safety Officer and away from its own details.",
+   "grouping_score": 6,
+   "grouping_reason": "Labels and values stay together, but the Storekeeper title is cut off from its details."
+  }
+ }
+}

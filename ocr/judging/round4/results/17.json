@@ -1,0 +1,102 @@
+{
+ "poster": 17,
+ "poster_word_count": 42,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "Transport",
+    "Logistics",
+    "DRIVER",
+    "SAR",
+    "1600",
+    "200",
+    "Requirements",
+    "NAQAL",
+    "SHAKEEL",
+    "REQUIRED",
+    "MEDLOG (truck cab)",
+    "MEDLOG (container)",
+    "VOLVO"
+   ],
+   "wrong_words": [
+    "y",
+    "F",
+    "a",
+    "S",
+    "fe",
+    "y",
+    "pee",
+    "ae",
+    "0",
+    "RE",
+    "FOL",
+    "JIRED",
+    "ra"
+   ],
+   "order_score": 7,
+   "order_reason": "What was read runs top to bottom, but junk and gaps break the flow.",
+   "grouping_score": 4,
+   "grouping_reason": "Salary has no amount, the job title lost Driver, and the license name is gone."
+  },
+  "B": {
+   "missed_words": [
+    "MEDLOG (truck cab)",
+    "MEDLOG (container)",
+    "VOLVO"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Follows the poster from top to bottom with the headline first.",
+   "grouping_score": 10,
+   "grouping_reason": "Title, salary, requirements and license lines all stay together."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [
+    "ont",
+    "ANe"
+   ],
+   "order_score": 8,
+   "order_reason": "Main order is right, but truck words and junk cut into the details.",
+   "grouping_score": 8,
+   "grouping_reason": "Most groups hold, but truck words split Requirements from its list."
+  },
+  "D": {
+   "missed_words": [
+    "MEDLOG",
+    "URGENT",
+    "TRAILER",
+    "MEDLOG (truck cab)",
+    "MEDLOG (container)"
+   ],
+   "wrong_words": [
+    "MZDLOG",
+    "URCENT",
+    "IRAILER",
+    "MzdloG",
+    "Nzaloe"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly top to bottom, but logo and truck words are mixed into the main text.",
+   "grouping_score": 7,
+   "grouping_reason": "Logo tagline splits the headline, and truck words cut into salary and requirements."
+  },
+  "E": {
+   "missed_words": [
+    "DRIVER",
+    "MEDLOG (container)"
+   ],
+   "wrong_words": [
+    "DRVER",
+    "a",
+    "IEOLOG",
+    "MMING",
+    "à"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly top to bottom, but logo, truck words and junk break in.",
+   "grouping_score": 6,
+   "grouping_reason": "Headline, salary, requirements and accommodation lines are each split by other text."
+  }
+ }
+}
