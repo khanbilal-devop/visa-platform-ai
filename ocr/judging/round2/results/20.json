@@ -1,0 +1,154 @@
+{
+ "poster": 20,
+ "poster_word_count": 50,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "ADVT",
+    "Release",
+    "Date",
+    "SHM",
+    "1-12-2026",
+    "KAMAZ (truck badge)"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Follows the poster from headline to footer, left to right.",
+   "grouping_score": 10,
+   "grouping_reason": "Job, phone, company, address and licence all stay together."
+  },
+  "B": {
+   "missed_words": [
+    "ADVT",
+    "Release",
+    "Date",
+    "SHM",
+    "1-12-2026",
+    "KAMAZ (truck badge)",
+    "II",
+    "cv4shella@gmail.com"
+   ],
+   "wrong_words": [
+    "ADU",
+    "Eeudube",
+    "Doie",
+    "DutlCLLULO",
+    "0-",
+    "KANVuA",
+    "Il",
+    "cvashella@gmail.com"
+   ],
+   "order_score": 7,
+   "order_reason": "Main part is in order, but the footer is mixed up.",
+   "grouping_score": 6,
+   "grouping_reason": "Address, company name, phone and licence number are split up."
+  },
+  "C": {
+   "missed_words": [
+    "ADVT",
+    "Release",
+    "Date",
+    "Bldg"
+   ],
+   "wrong_words": [
+    "ADVI",
+    "Reledse",
+    "Dafe",
+    "BIdg"
+   ],
+   "order_score": 7,
+   "order_reason": "Main part is in order, but the footer jumps between columns.",
+   "grouping_score": 7,
+   "grouping_reason": "Job and phone are intact, but the address and company name are split."
+  },
+  "D": {
+   "missed_words": [
+    "ADVT",
+    "Release",
+    "Date",
+    "SHM",
+    "1-12-2026",
+    "Urgently",
+    "Required",
+    "for",
+    "RUSSIA",
+    "Working",
+    "Video",
+    "Complete",
+    "Set",
+    "of",
+    "Documents",
+    "KAMAZ (truck badge)",
+    "KAMAZ",
+    "Truck",
+    "Trailer",
+    "Driver",
+    "Road",
+    "Train",
+    "6",
+    "4",
+    "6",
+    "Attractive",
+    "Salary",
+    "80896",
+    "62645",
+    "SOC",
+    "SHELLA",
+    "OVERSEAS",
+    "Vyaparabhavan",
+    "Floor"
+   ],
+   "wrong_words": [
+    "KAR",
+    "ler",
+    "as",
+    "EWES",
+    "as",
+    "ee",
+    "%",
+    "Vi",
+    "bh",
+    "Fl",
+    "4",
+    "N",
+    "YOpIR",
+    "ORIEN",
+    "BSG",
+    "Hina",
+    "FOR",
+    "ww"
+   ],
+   "order_score": 2,
+   "order_reason": "Most of the poster is gone and the footer lines are out of order.",
+   "grouping_score": 3,
+   "grouping_reason": "Only a few footer items stay whole; the job, salary and phone are missing."
+  },
+  "E": {
+   "missed_words": [
+    "ADVT",
+    "Release",
+    "Date",
+    "SHM",
+    "1-12-2026"
+   ],
+   "wrong_words": [
+    "ADVI",
+    "Kelease",
+    "uge",
+    ">nm",
+    "1-12-2020",
+    "CBEEE",
+    "Srm",
+    "@",
+    "a",
+    "GCA",
+    "gs",
+    "5"
+   ],
+   "order_score": 7,
+   "order_reason": "Main part is in order, but the footer jumps between columns.",
+   "grouping_score": 6,
+   "grouping_reason": "Phone, address and company name are split, with junk in between."
+  }
+ }
+}

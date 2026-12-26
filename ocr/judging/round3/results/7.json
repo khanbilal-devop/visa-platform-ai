@@ -1,0 +1,148 @@
+{
+ "poster": 7,
+ "poster_word_count": 203,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [
+    "酒炎机",
+    "CIFC"
+   ],
+   "order_score": 6,
+   "order_reason": "Jobs run top to bottom, but the right side box lines are mixed into the job blocks.",
+   "grouping_score": 6,
+   "grouping_reason": "Titles and salaries stay close, but side box lines split job details and Accommodation/Transportation from their text."
+  },
+  "B": {
+   "missed_words": [
+    "Salary",
+    "Salary",
+    "Salary",
+    "Salary",
+    "SAR",
+    "2,650",
+    "SAR",
+    "2,250",
+    "SAR",
+    "2,250",
+    "SAR",
+    "2,000",
+    "IFC"
+   ],
+   "wrong_words": [
+    "SAhz6so",
+    "5ah3,250",
+    "S4h3250",
+    "Sahzooo",
+    "IItO",
+    "92311",
+    "gfc"
+   ],
+   "order_score": 5,
+   "order_reason": "Main flow can be followed, but side box lines cut in and stray words are dumped at the end.",
+   "grouping_score": 4,
+   "grouping_reason": "Salaries are broken up, food pay sits apart, side box lines cut in and three Exp words are at the end."
+  },
+  "C": {
+   "missed_words": [
+    "IFC"
+   ],
+   "wrong_words": [
+    "Mathahl",
+    "SEBML",
+    "AFC",
+    "2"
+   ],
+   "order_score": 6,
+   "order_reason": "Jobs run top to bottom, but the right side box lines are mixed into the job blocks.",
+   "grouping_score": 6,
+   "grouping_reason": "Title and salary stay together, but food pay is split off and side box lines cut into jobs."
+  },
+  "D": {
+   "missed_words": [
+    "PRODUCTION",
+    "PLANNER",
+    "Salary",
+    "Salary",
+    "Salary",
+    "Salary",
+    "Salary",
+    "Salary",
+    "SAR",
+    "3,500",
+    "3,750",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "200",
+    "FOOD",
+    "SAR",
+    "2,250",
+    "2,400",
+    "SAR",
+    "2,000",
+    "2,250",
+    "Age",
+    "Good",
+    "English",
+    "Required",
+    "Transportation",
+    "Provided",
+    "by",
+    "The",
+    "ONLINE",
+    "ZOOM",
+    "INTERVIEW",
+    "IFC"
+   ],
+   "wrong_words": [
+    "4",
+    "oa",
+    "onbuc",
+    "AMIEL",
+    "Arvyfreryc",
+    "w",
+    "4",
+    "Axritwrny",
+    "J",
+    "w",
+    "jj",
+    "i",
+    "y",
+    "Ase",
+    "toa",
+    "Bae",
+    "om",
+    "mea"
+   ],
+   "order_score": 7,
+   "order_reason": "Left column then right column in good order, but the logo comes late and some parts are gone.",
+   "grouping_score": 5,
+   "grouping_reason": "Job details stay together, but one job has no title and several salaries and all food pay are lost."
+  },
+  "E": {
+   "missed_words": [
+    "IFC",
+    "Integrated",
+    "Fiber",
+    "Cables",
+    "IFC",
+    "ONLINE",
+    "ZOOM",
+    "INTERVIEW"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Headline, then every job, then the side box, same as the poster.",
+   "grouping_score": 10,
+   "grouping_reason": "Every title, salary, label and value stays together."
+  }
+ }
+}

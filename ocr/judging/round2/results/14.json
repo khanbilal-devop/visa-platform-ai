@@ -1,0 +1,120 @@
+{
+ "poster": 14,
+ "poster_word_count": 54,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [
+    "我",
+    "$"
+   ],
+   "order_score": 6,
+   "order_reason": "Top to bottom overall, but left and right columns are mixed line by line.",
+   "grouping_score": 5,
+   "grouping_reason": "Pay lines stay together, but Barber Shop, Age, Good Looking Handsome Barber Required and Visa/Wakala are split by other lines."
+  },
+  "B": {
+   "missed_words": [
+    "BARBER",
+    "SHOP"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Follows the poster from headline to details to notes and quantity.",
+   "grouping_score": 9,
+   "grouping_reason": "All groups stay together; only stray blank lines split a few labels from their values."
+  },
+  "C": {
+   "missed_words": [
+    "BARBER",
+    "SHOP",
+    "1,000"
+   ],
+   "wrong_words": [
+    "@2A3",
+    "StToP",
+    "4P",
+    "[,OOO",
+    "BLZ"
+   ],
+   "order_score": 5,
+   "order_reason": "Mostly top to bottom, but columns are mixed and Age and good land at the very end.",
+   "grouping_score": 4,
+   "grouping_reason": "Age is cut off from Maximum 25 Years Old, good is pulled out of its sentence, and side blocks are mixed."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [
+    "2MW",
+    "UDENW",
+    "I",
+    "Barberx",
+    "E",
+    "Y"
+   ],
+   "order_score": 8,
+   "order_reason": "Good order overall, with Good Looking placed inside the age lines and Qty between the two notes.",
+   "grouping_score": 7,
+   "grouping_reason": "Most groups hold, but the age line, the Good Looking block and the notes are each split once."
+  },
+  "E": {
+   "missed_words": [
+    "FOR",
+    "SAUDI",
+    "ARABIA",
+    "BARBER",
+    "SHOP",
+    "Indian",
+    "Experience",
+    "Barber",
+    "Salary",
+    "1,800",
+    "SAR",
+    "200",
+    "1,000",
+    "Age",
+    "Maximum",
+    "25",
+    "Years",
+    "Old",
+    "Sector",
+    "Riyadh",
+    "Required",
+    "Skill",
+    "Test",
+    "Required",
+    "Visa",
+    "Ready",
+    "Wakala",
+    "Ready",
+    "Selection",
+    "Notes",
+    "Qty",
+    "4"
+   ],
+   "wrong_words": [
+    "2",
+    "¥?",
+    "@",
+    "}",
+    "||",
+    "Lip",
+    "Ae",
+    "eRe",
+    "TH",
+    "=",
+    "Q",
+    "Ly",
+    "ita",
+    "Z",
+    "|",
+    "ie",
+    "=."
+   ],
+   "order_score": 4,
+   "order_reason": "The few lines left run roughly top to bottom, but the two notes are swapped and most of the poster is gone.",
+   "grouping_score": 3,
+   "grouping_reason": "The two notes are whole, but Food and Accommodation lost their amounts and most groups are missing."
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "poster": 9,
+ "poster_word_count": 35,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "PASSPORT (on icon)"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Labels stay with values, and Send CV, Work Video, Passport Copy are kept whole."
+  },
+  "B": {
+   "missed_words": [
+    "حلاق"
+   ],
+   "wrong_words": [
+    "001",
+    "UDE",
+    "ENEN",
+    "n",
+    "L",
+    "TTRLI",
+    "gs",
+    "a"
+   ],
+   "order_score": 7,
+   "order_reason": "Main order is right, but junk breaks it up and the last row is read across the columns.",
+   "grouping_score": 6,
+   "grouping_reason": "Junk sits between Duty and 10 Hours, and Send CV, Work Video, Passport Copy are split."
+  },
+  "C": {
+   "missed_words": [
+    "URGENT",
+    "REQUIREMENT",
+    "FOR (headline)",
+    "SAUDI",
+    "ARABIA",
+    "Professional",
+    "Barber",
+    "Fresh",
+    "1500",
+    "حلاق",
+    "PASSPORT (on icon)"
+   ],
+   "wrong_words": [
+    "00",
+    "Ovo",
+    "Y;",
+    "hye",
+    "3|",
+    "aad"
+   ],
+   "order_score": 6,
+   "order_reason": "What it read is in order, but the headline and job title are gone and the last row is read across.",
+   "grouping_score": 5,
+   "grouping_reason": "Most labels stay near values, but Position has no job title, the salary is broken, and the last three pairs are split."
+  },
+  "D": {
+   "missed_words": [
+    "حلاق"
+   ],
+   "wrong_words": [],
+   "order_score": 8,
+   "order_reason": "Follows the poster well; only the last row is read across the columns.",
+   "grouping_score": 7,
+   "grouping_reason": "Labels stay with values, but Send CV, Work Video, Passport Copy are split."
+  },
+  "E": {
+   "missed_words": [
+    "حلاق"
+   ],
+   "wrong_words": [
+    "Ex",
+    "D24j",
+    "G1"
+   ],
+   "order_score": 8,
+   "order_reason": "Follows the poster well; the last row is read across the columns with a little junk.",
+   "grouping_score": 6,
+   "grouping_reason": "Labels stay with values, but the last three pairs are split and junk sits before Copy."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "poster": 13,
+ "poster_word_count": 82,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 6,
+   "order_reason": "Top to bottom is right, but the two job cards are read across and mixed line by line.",
+   "grouping_score": 4,
+   "grouping_reason": "Lines are whole, but labels, values and salaries of the two jobs are interleaved."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 5,
+   "order_reason": "Two job cards are mixed line by line, and Key, Key and one Salary are dumped at the end.",
+   "grouping_score": 3,
+   "grouping_reason": "Jobs are interleaved, Key is split from Benefits, and Salary is pulled out of the Leave Salary line."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Headline first, then the full left card, then the full right card, as on the poster.",
+   "grouping_score": 10,
+   "grouping_reason": "Each job keeps its own qualification, experience, salary and benefits."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 6,
+   "order_reason": "Top to bottom is right, but the two job cards are read across and mixed line by line.",
+   "grouping_score": 4,
+   "grouping_reason": "Lines are whole, but labels, values and salaries of the two jobs are interleaved."
+  },
+  "E": {
+   "missed_words": [
+    "Salary",
+    "Key",
+    "Benefits",
+    "Salary",
+    "Key",
+    "Benefits"
+   ],
+   "wrong_words": [
+    "a",
+    "¥",
+    "es",
+    "¥",
+    "p7"
+   ],
+   "order_score": 6,
+   "order_reason": "Each card is in order, but Doha, Qatar and the intro line come after the whole Safety Officer card.",
+   "grouping_score": 8,
+   "grouping_reason": "Each job's details stay together, but the salary amounts and benefits lack their labels and the location is split from the headline."
+  }
+ }
+}

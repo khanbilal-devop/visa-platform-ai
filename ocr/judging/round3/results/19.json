@@ -1,0 +1,72 @@
+{
+ "poster": 19,
+ "poster_word_count": 74,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "al"
+   ],
+   "wrong_words": [],
+   "order_score": 8,
+   "order_reason": "Follows the poster, but the two requirement columns are mixed",
+   "grouping_score": 7,
+   "grouping_reason": "Age and hours boxes are split up, and some salary and licence lines are broken"
+  },
+  "B": {
+   "missed_words": [
+    "al",
+    "SAUDI",
+    "ARABIA"
+   ],
+   "wrong_words": [
+    "a)",
+    "j",
+    "©",
+    "@",
+    "228)",
+    "Ley",
+    "(md)"
+   ],
+   "order_score": 8,
+   "order_reason": "Follows the poster, but the two requirement columns are read across",
+   "grouping_score": 7,
+   "grouping_reason": "Jobs and salaries stay together, but age and hours are mixed with junk between"
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster",
+   "grouping_score": 10,
+   "grouping_reason": "All related words stay together"
+  },
+  "D": {
+   "missed_words": [
+    "al",
+    "zayer"
+   ],
+   "wrong_words": [
+    "a",
+    "zager",
+    "DO",
+    "D"
+   ],
+   "order_score": 8,
+   "order_reason": "Follows the poster, but the two requirement columns are mixed",
+   "grouping_score": 7,
+   "grouping_reason": "Age and hours lines are mixed: AGE BELOW, 12 HOURS DUTY, 40 YEARS, 6 DAYS A WEEK, with junk between"
+  },
+  "E": {
+   "missed_words": [
+    "al"
+   ],
+   "wrong_words": [
+    "zakia"
+   ],
+   "order_score": 8,
+   "order_reason": "Follows the poster, but the two requirement columns are mixed",
+   "grouping_score": 8,
+   "grouping_reason": "Age and hours lines are mixed: AGE BELOW, 12 HOURS DUTY, 40 YEARS, 6 DAYS A WEEK"
+  }
+ }
+}

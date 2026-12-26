@@ -1,0 +1,98 @@
+{
+ "poster": 2,
+ "poster_word_count": 55,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "BAHRAIN (headline)",
+    "FREE"
+   ],
+   "wrong_words": [
+    "E",
+    "BAFRAING",
+    "AFE"
+   ],
+   "order_score": 10,
+   "order_reason": "Every line follows the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "All labels stay with their values and lines are kept whole."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster; the $ icon sign lands just after the salary line, which is harmless.",
+   "grouping_score": 10,
+   "grouping_reason": "All labels stay with their values and lines are kept whole."
+  },
+  "C": {
+   "missed_words": [
+    "URGENTLY",
+    "REQUIRED (headline)",
+    "BAHRAIN (headline)",
+    "FRESH",
+    "RETURN",
+    "ONLINE",
+    "INTERVIEW",
+    "CATEGORY",
+    "MECHANICAL",
+    "ENGINE",
+    "NEGOTIABLE",
+    "BAHRAIN (sector)",
+    "HOURS",
+    "DAYS (6 days)",
+    "A (a week)",
+    "WEEK",
+    "21",
+    "30",
+    "4",
+    "NOTE",
+    "2YEARS"
+   ],
+   "wrong_words": [
+    "p",
+    "BAHRAINE}",
+    "AN",
+    "Vv",
+    "if",
+    "NICAL",
+    "NGIN",
+    "GINE",
+    "HE.",
+    "|",
+    "= =",
+    "HOSOB",
+    "Re",
+    "Bs",
+    "y",
+    "yx",
+    "h\\",
+    "@",
+    "}",
+    "«5"
+   ],
+   "order_score": 6,
+   "order_reason": "What was read runs top to bottom, but big gaps and a block of junk break the flow.",
+   "grouping_score": 3,
+   "grouping_reason": "Most labels (salary, sector, age, qty) lost their values; only a few full lines stay whole."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "All labels stay with their values; 2YEARS sits on its own line but right next to its text."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "G"
+   ],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom.",
+   "grouping_score": 9,
+   "grouping_reason": "Labels and values stay together; a stray G splits the free accommodation and transportation line."
+  }
+ }
+}

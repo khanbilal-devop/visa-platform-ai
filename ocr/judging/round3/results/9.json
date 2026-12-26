@@ -1,0 +1,86 @@
+{
+ "poster": 9,
+ "poster_word_count": 35,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "PASSPORT (on icon)"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom",
+   "grouping_score": 10,
+   "grouping_reason": "Labels stay with values and all three selection items are whole"
+  },
+  "B": {
+   "missed_words": [
+    "حلاق"
+   ],
+   "wrong_words": [],
+   "order_score": 8,
+   "order_reason": "Right order until the selection boxes, which are read row by row",
+   "grouping_score": 7,
+   "grouping_reason": "Send CV, Work Video and Passport Copy are split across rows; the rest is together"
+  },
+  "C": {
+   "missed_words": [
+    "حلاق"
+   ],
+   "wrong_words": [
+    "Ex",
+    "D24j",
+    "G1"
+   ],
+   "order_score": 8,
+   "order_reason": "Right order until the selection boxes, read row by row with junk between",
+   "grouping_score": 6,
+   "grouping_reason": "Send CV, Work Video and Passport Copy are split across rows, with junk before Copy"
+  },
+  "D": {
+   "missed_words": [
+    "URGENT",
+    "REQUIREMENT",
+    "FOR",
+    "SAUDI",
+    "ARABIA",
+    "Professional",
+    "Barber",
+    "Fresh",
+    "1500",
+    "حلاق",
+    "PASSPORT (on icon)"
+   ],
+   "wrong_words": [
+    "00",
+    "Ovo",
+    "Y;",
+    "hye",
+    "3|",
+    "aad"
+   ],
+   "order_score": 6,
+   "order_reason": "What was read is in order, but the headline and job title are gone and the last boxes are read by row",
+   "grouping_score": 5,
+   "grouping_reason": "Position has no job title, salary is cut to 00 SR, and selection items are split"
+  },
+  "E": {
+   "missed_words": [
+    "حلاق"
+   ],
+   "wrong_words": [
+    "001",
+    "UDE",
+    "ENEN",
+    "n",
+    "L",
+    "TTRLI",
+    "gs",
+    "a"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly right order, but junk breaks the headline and the last boxes are read by row",
+   "grouping_score": 6,
+   "grouping_reason": "Send CV, Work Video and Passport Copy are split across rows, and junk sits between Duty and 10 Hours"
+  }
+ }
+}

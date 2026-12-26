@@ -1,0 +1,65 @@
+{
+ "poster": 13,
+ "poster_word_count": 83,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 6,
+   "order_reason": "Headline first and top to bottom, but the two job cards are mixed line by line.",
+   "grouping_score": 5,
+   "grouping_reason": "Lines are whole, but each label and value is split from its own job by the other card's text."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 6,
+   "order_reason": "Headline first and top to bottom, but the two job cards are mixed line by line.",
+   "grouping_score": 5,
+   "grouping_reason": "Lines are whole, but each label and value is split from its own job by the other card's text."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Headline, intro, then each job card in full, same as the poster.",
+   "grouping_score": 10,
+   "grouping_reason": "Each job stays with its own details, salary and benefits (& shows as &amp;, treated as a symbol difference only)."
+  },
+  "D": {
+   "missed_words": [
+    "Salary (Safety Officer label)",
+    "Key (Safety Officer)",
+    "Benefits (Safety Officer)",
+    "Salary (Storekeeper label)",
+    "Key (Storekeeper)",
+    "Benefits (Storekeeper)"
+   ],
+   "wrong_words": [
+    "~~",
+    "a",
+    "¥",
+    "<",
+    "<",
+    "es",
+    "¥",
+    "<",
+    "p7"
+   ],
+   "order_score": 7,
+   "order_reason": "Each card reads in order, but Doha, Qatar and the intro line come after the first job.",
+   "grouping_score": 8,
+   "grouping_reason": "Each job stays with its details, but the salary amounts and benefits lost their labels."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "="
+   ],
+   "order_score": 5,
+   "order_reason": "Two cards are mixed line by line, and Key, Key and Salary are thrown to the end.",
+   "grouping_score": 4,
+   "grouping_reason": "Cards are mixed, Key is cut from Benefits, and Leave Salary and Diploma / Similar are split."
+  }
+ }
+}

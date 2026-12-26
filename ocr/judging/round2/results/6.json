@@ -1,0 +1,80 @@
+{
+ "poster": 6,
+ "poster_word_count": 58,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "URGENT",
+    "REQUIREMENT",
+    "FOR",
+    "OMAN",
+    "ALUMINIUM",
+    "FABRICATORS",
+    "160",
+    "OMR",
+    "9",
+    "DUTY",
+    "OMR"
+   ],
+   "wrong_words": [
+    "PABRICATORS",
+    "T6OOMR",
+    "puTY",
+    "0mr",
+    "g",
+    "'i",
+    "9"
+   ],
+   "order_score": 7,
+   "order_reason": "Runs top to bottom, but the main headline is gone and table labels come before job titles.",
+   "grouping_score": 6,
+   "grouping_reason": "Job rows stay on one line, but the first job is broken and the four benefits are mixed across lines."
+  },
+  "B": {
+   "missed_words": [
+    "OMR",
+    "OMR"
+   ],
+   "wrong_words": [
+    "0MR",
+    "0MR"
+   ],
+   "order_score": 7,
+   "order_reason": "Sections are in the right order, but the job rows and benefits are read across, not box by box.",
+   "grouping_score": 5,
+   "grouping_reason": "First job title is split by its salary and duty, labels sit apart from values, and benefits are split."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [
+    "I",
+    "I",
+    "2",
+    "9",
+    "Er"
+   ],
+   "order_score": 4,
+   "order_reason": "Top is fine, but the footer comes before the foreman salary and half of the benefits.",
+   "grouping_score": 3,
+   "grouping_reason": "Foreman is far from its salary and duty, the first job title is split, and benefits are broken up."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 7,
+   "order_reason": "Sections are in the right order, but the job rows and benefits are read across, not box by box.",
+   "grouping_score": 5,
+   "grouping_reason": "First job title is split by its salary and duty, labels sit apart from values, and benefits are split."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "&amp;"
+   ],
+   "order_score": 10,
+   "order_reason": "Follows the poster from top to bottom and left to right.",
+   "grouping_score": 10,
+   "grouping_reason": "Each job keeps its salary and duty, and each benefit stays whole."
+  }
+ }
+}

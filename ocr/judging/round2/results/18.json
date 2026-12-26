@@ -1,0 +1,91 @@
+{
+ "poster": 18,
+ "poster_word_count": 58,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "ROMANIA",
+    "Heavy",
+    "Truck",
+    "Trailer",
+    "Driver",
+    "Job",
+    "Opportunity",
+    "Employer",
+    "SC",
+    "Express",
+    "Euroscan",
+    "Salary",
+    "English",
+    "is",
+    "Must"
+   ],
+   "wrong_words": [
+    "-6",
+    "per:",
+    "ff",
+    "Se",
+    "fs)",
+    "s",
+    "yume",
+    "iv)",
+    "@",
+    "@",
+    "Mugs",
+    "@",
+    "Ss",
+    "g",
+    "a"
+   ],
+   "order_score": 6,
+   "order_reason": "What is there runs top to bottom, but the headline and employer are gone and junk breaks it up.",
+   "grouping_score": 6,
+   "grouping_reason": "Most labels sit with their values, but the salary label is lost and the four benefits are split across rows."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 4,
+   "order_reason": "ROMANIA and Truck land at the very end, and the left and right boxes are mixed line by line.",
+   "grouping_score": 4,
+   "grouping_reason": "Job title is broken up, labels are cut off from values, and benefit pairs are split."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Follows the poster from headline to footer, one box at a time.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label sits with its value and each benefit stays whole."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 6,
+   "order_reason": "Headline and footer are in place, but the left and right boxes are mixed line by line.",
+   "grouping_score": 5,
+   "grouping_reason": "Title and salary stay whole, but Process Time, Visa Appointment and the benefits are split up."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "PA",
+    "A",
+    "1ai",
+    "JESTE",
+    "EE",
+    "B",
+    "LEIEI",
+    "U",
+    "J",
+    "a",
+    "L",
+    "C"
+   ],
+   "order_score": 5,
+   "order_reason": "Starts and ends right, but the two boxes are mixed and junk sits in between.",
+   "grouping_score": 4,
+   "grouping_reason": "Labels are cut off from values, benefits are split, and junk breaks up the employer and salary parts."
+  }
+ }
+}

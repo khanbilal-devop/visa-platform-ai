@@ -1,0 +1,78 @@
+{
+ "poster": 3,
+ "poster_word_count": 103,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "company (in Overtime line)"
+   ],
+   "wrong_words": [
+    "co",
+    "E",
+    "E",
+    "companyi",
+    "I",
+    "a"
+   ],
+   "order_score": 7,
+   "order_reason": "Logo text is mixed into the WE ARE HIRING headline; the rest is in order.",
+   "grouping_score": 7,
+   "grouping_reason": "WE ARE HIRING and the logo name are split up; job details stay together."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 9,
+   "order_reason": "Logo text comes just before the headline; the rest is in order.",
+   "grouping_score": 8,
+   "grouping_reason": "Month is cut onto its own line after each pay amount, and CONTACT is split from WHATSAPP."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 8,
+   "order_reason": "Logo text sits between WE ARE and HIRING; the rest is in order.",
+   "grouping_score": 8,
+   "grouping_reason": "The headline is split by the logo text; all job details stay together."
+  },
+  "D": {
+   "missed_words": [
+    "WE",
+    "ARE",
+    "HIRING"
+   ],
+   "wrong_words": [
+    "eee",
+    "f",
+    "WwW",
+    "W",
+    "F",
+    "A",
+    "Fe",
+    "FE",
+    "te",
+    "Q",
+    "9"
+   ],
+   "order_score": 7,
+   "order_reason": "The main headline is lost and junk sits at the top; the rest is in order.",
+   "grouping_score": 8,
+   "grouping_reason": "Junk is stuck to the logo line and some labels, but labels and values stay together."
+  },
+  "E": {
+   "missed_words": [
+    "POSITION"
+   ],
+   "wrong_words": [
+    "POSISION",
+    "CENTRALY",
+    "WHATSON",
+    "401/7000-7022"
+   ],
+   "order_score": 9,
+   "order_reason": "Logo text comes just before the headline; the rest is in order.",
+   "grouping_score": 9,
+   "grouping_reason": "Labels and values stay together; one made-up line breaks up the contact block."
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "poster": 1,
+ "poster_word_count": 118,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [
+    "🌐",
+    "❑",
+    "🌐",
+    "☎",
+    "☎",
+    "☎",
+    "☎",
+    "☎"
+   ],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Labels, values and bullet points all stay together; only wrong icon symbols added."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 7,
+   "order_reason": "Mostly right, but 'fire' and 'Ability' are pushed to the very end.",
+   "grouping_score": 7,
+   "grouping_reason": "Two bullets lose a word and a few lines are split, but labels and values stay close."
+  },
+  "C": {
+   "missed_words": [
+    "QTY",
+    "1",
+    "Required",
+    "Qualifications",
+    "and",
+    "Skills"
+   ],
+   "wrong_words": [
+    "(955",
+    "©",
+    "©",
+    "©",
+    "&",
+    "©",
+    "=)",
+    "Q",
+    "dah",
+    "w",
+    "©"
+   ],
+   "order_score": 8,
+   "order_reason": "Text follows the poster, but junk symbols break up the headline.",
+   "grouping_score": 7,
+   "grouping_reason": "Bullets and salary stay together, but the headline is split by junk and the quantity and skills heading are lost."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [
+    "S"
+   ],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Labels, values and bullet lines stay together; one stray S sits by the salary."
+  },
+  "E": {
+   "missed_words": [
+    "SAUDI"
+   ],
+   "wrong_words": [
+    "SAUD",
+    "in"
+   ],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom.",
+   "grouping_score": 9,
+   "grouping_reason": "Nearly all together, but Saudi Arabia in the headline is split over two lines."
+  }
+ }
+}

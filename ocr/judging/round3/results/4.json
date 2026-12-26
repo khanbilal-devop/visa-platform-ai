@@ -1,0 +1,70 @@
+{
+ "poster": 4,
+ "poster_word_count": 84,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [
+    "coo"
+   ],
+   "order_score": 7,
+   "order_reason": "Logo text is mixed into the WE ARE HIRING headline; the rest is in order.",
+   "grouping_score": 7,
+   "grouping_reason": "Headline and logo text are both split up; all job details stay together."
+  },
+  "B": {
+   "missed_words": [
+    "REQUIRED"
+   ],
+   "wrong_words": [
+    "REOUIRED"
+   ],
+   "order_score": 8,
+   "order_reason": "Logo text sits between WE ARE and HIRING; the rest is in order.",
+   "grouping_score": 8,
+   "grouping_reason": "WE ARE HIRING is split by the logo text; all other groups are intact."
+  },
+  "C": {
+   "missed_words": [
+    "1100"
+   ],
+   "wrong_words": [
+    "I100"
+   ],
+   "order_score": 9,
+   "order_reason": "Logo text comes just before the main headline; the rest is in order.",
+   "grouping_score": 9,
+   "grouping_reason": "Groups hold together, with a few lines broken in two, like Duty and Overtime."
+  },
+  "D": {
+   "missed_words": [
+    "WE",
+    "ARE",
+    "IN",
+    "SAUDI",
+    "ARABIA",
+    "Salary"
+   ],
+   "wrong_words": [
+    "uy",
+    "WX",
+    "saiary",
+    "'e",
+    "0",
+    "23"
+   ],
+   "order_score": 8,
+   "order_reason": "Order follows the poster, but part of the headline and logo text is gone.",
+   "grouping_score": 8,
+   "grouping_reason": "Job details stay together, but headline and logo groups are incomplete and icon junk is mixed in."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 9,
+   "order_reason": "Follows the poster well, but the top right logo text comes at the very end.",
+   "grouping_score": 10,
+   "grouping_reason": "All related words stay together, including headline, labels and values."
+  }
+ }
+}

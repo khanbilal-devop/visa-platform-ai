@@ -1,0 +1,94 @@
+{
+ "poster": 2,
+ "poster_word_count": 54,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "BAHRAIN",
+    "FREE"
+   ],
+   "wrong_words": [
+    "E",
+    "BAFRAING",
+    "AFE"
+   ],
+   "order_score": 10,
+   "order_reason": "Same top to bottom order as the poster.",
+   "grouping_score": 10,
+   "grouping_reason": "Labels stay with their values and lines stay whole."
+  },
+  "B": {
+   "missed_words": [
+    "URGENTLY",
+    "REQUIRED",
+    "BAHRAIN",
+    "FRESH",
+    "RETURN",
+    "ONLINE",
+    "INTERVIEW",
+    "CATEGORY",
+    "MECHANICAL",
+    "ENGINE",
+    "NEGOTIABLE",
+    "BAHRAIN",
+    "HOURS",
+    "DAYS",
+    "A",
+    "WEEK",
+    "21-30",
+    "4",
+    "NOTE",
+    "2YEARS"
+   ],
+   "wrong_words": [
+    "p",
+    "BAHRAINE}",
+    "AN",
+    "Vv",
+    "if",
+    "NICAL",
+    "NGIN",
+    "GINE",
+    "HE.",
+    "HOSOB",
+    "Re",
+    "Bs",
+    "y",
+    "yx",
+    "h\\",
+    "@",
+    "«5"
+   ],
+   "order_score": 6,
+   "order_reason": "What was read is in order, but the headline is gone and junk breaks the flow.",
+   "grouping_score": 3,
+   "grouping_reason": "Most labels lost their values and the job title is broken up."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster.",
+   "grouping_score": 10,
+   "grouping_reason": "All labels and values stay together; only a small line break after 2YEARS."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster; the $ is from the money bag icon.",
+   "grouping_score": 10,
+   "grouping_reason": "All labels and values stay together."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "G"
+   ],
+   "order_score": 10,
+   "order_reason": "Same order as the poster; the $ is from the money bag icon.",
+   "grouping_score": 9,
+   "grouping_reason": "A stray G splits the free accommodation and transportation line."
+  }
+ }
+}

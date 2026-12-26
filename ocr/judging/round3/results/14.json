@@ -1,0 +1,116 @@
+{
+ "poster": 14,
+ "poster_word_count": 54,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "FOR",
+    "SAUDI",
+    "ARABIA",
+    "BARBER",
+    "SHOP",
+    "Indian",
+    "Experience",
+    "Barber",
+    "Salary",
+    "1,800",
+    "SAR",
+    "200",
+    "1,000",
+    "Age",
+    "Maximum",
+    "25",
+    "Years",
+    "Old",
+    "Sector",
+    "Riyadh",
+    "Required",
+    "Skill",
+    "Test",
+    "Required",
+    "Visa",
+    "Ready",
+    "Wakala",
+    "Ready",
+    "Selection",
+    "Notes",
+    "Qty",
+    "4"
+   ],
+   "wrong_words": [
+    "2",
+    "¥?",
+    "@",
+    "Lip",
+    "Ae",
+    "eRe",
+    "TH",
+    "Q",
+    "Ly",
+    "ita",
+    "Z",
+    "ie"
+   ],
+   "order_score": 4,
+   "order_reason": "The few parts found run top to bottom, but most are missing and the two notes are swapped.",
+   "grouping_score": 2,
+   "grouping_reason": "Food and accommodation lost their amounts, and most labels and values are gone."
+  },
+  "B": {
+   "missed_words": [
+    "BARBER",
+    "SHOP",
+    "1,000"
+   ],
+   "wrong_words": [
+    "@2A3",
+    "StToP",
+    "4P",
+    "[,OOO",
+    "BLZ"
+   ],
+   "order_score": 6,
+   "order_reason": "Mostly top to bottom, but Age and good land at the very end and left and right boxes mix.",
+   "grouping_score": 5,
+   "grouping_reason": "Age is cut off from Maximum 25, good is pulled out of its line, and side boxes are mixed."
+  },
+  "C": {
+   "missed_words": [
+    "BARBER",
+    "SHOP"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Follows the poster from headline to quantity with no jumps.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label stays with its value and each box is kept together."
+  },
+  "D": {
+   "missed_words": [
+    "Barber"
+   ],
+   "wrong_words": [
+    "2MW",
+    "UDENW",
+    "I",
+    "Barberx",
+    "E",
+    "Y"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly right, but the left box mixes with the age lines and Qty sits between the notes.",
+   "grouping_score": 7,
+   "grouping_reason": "Pay lines are intact, but Age, the Good Looking box and the notes are each split."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "我"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly right, but the shop sign, left box and bottom boxes mix with their neighbours.",
+   "grouping_score": 6,
+   "grouping_reason": "Pay lines are intact, but Age, Good Looking, Visa/Wakala and the shop sign are each split."
+  }
+ }
+}

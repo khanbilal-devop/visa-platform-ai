@@ -1,0 +1,74 @@
+{
+ "poster": 19,
+ "poster_word_count": 74,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "al"
+   ],
+   "wrong_words": [
+    "zakia"
+   ],
+   "order_score": 9,
+   "order_reason": "Right order, except the two requirement boxes are mixed line by line.",
+   "grouping_score": 8,
+   "grouping_reason": "Jobs and pay stay together, but 'Age below' is split from '40 years' and the duty lines are split."
+  },
+  "B": {
+   "missed_words": [
+    "al",
+    "Saudi",
+    "Arabia"
+   ],
+   "wrong_words": [
+    "a)",
+    "; j |",
+    "©",
+    "@",
+    "@",
+    "@",
+    "=",
+    "228)",
+    "Ley",
+    "‘ (md)"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster, but the two requirement boxes are read across.",
+   "grouping_score": 8,
+   "grouping_reason": "Jobs and pay stay together, but the age and duty lines are mixed across the two boxes."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster.",
+   "grouping_score": 10,
+   "grouping_reason": "All jobs, pay and requirements stay together."
+  },
+  "D": {
+   "missed_words": [
+    "al"
+   ],
+   "wrong_words": [],
+   "order_score": 9,
+   "order_reason": "Right order, except the two requirement boxes are mixed line by line.",
+   "grouping_score": 7,
+   "grouping_reason": "Pay lines are broken into pieces and the age and duty lines are split."
+  },
+  "E": {
+   "missed_words": [
+    "al",
+    "zayer"
+   ],
+   "wrong_words": [
+    "a",
+    "zager",
+    "DO D"
+   ],
+   "order_score": 9,
+   "order_reason": "Right order, except the two requirement boxes are mixed line by line.",
+   "grouping_score": 8,
+   "grouping_reason": "Jobs and pay stay together, but the age and duty lines are split, with junk between them."
+  }
+ }
+}

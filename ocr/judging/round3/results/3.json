@@ -1,0 +1,80 @@
+{
+ "poster": 3,
+ "poster_word_count": 103,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "company"
+   ],
+   "wrong_words": [
+    "co",
+    "E",
+    "E",
+    "companyi",
+    "I",
+    "a"
+   ],
+   "order_score": 7,
+   "order_reason": "Logo text is mixed into the WE ARE HIRING headline; the rest is in order.",
+   "grouping_score": 7,
+   "grouping_reason": "Headline and logo name are both split up; job details stay together, with a stray 'a' in the phone number."
+  },
+  "B": {
+   "missed_words": [
+    "POSITION"
+   ],
+   "wrong_words": [
+    "POSISION",
+    "CENTRALY",
+    "WHATSON",
+    "401/7000-7022"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster order, with one made-up line near the end.",
+   "grouping_score": 9,
+   "grouping_reason": "Labels and values stay together; a fake contact line sits between the phone number and the last line."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Follows the poster from top to bottom.",
+   "grouping_score": 8,
+   "grouping_reason": "Month is split from each pay amount and CONTACT from WHATSAPP; the rest stays together."
+  },
+  "D": {
+   "missed_words": [
+    "WE",
+    "ARE",
+    "HIRING"
+   ],
+   "wrong_words": [
+    "eee",
+    "f",
+    "WwW",
+    "W",
+    "F",
+    "A",
+    "Fe",
+    "FE",
+    "©)",
+    "(te))",
+    "@)",
+    "@Q",
+    "(9)"
+   ],
+   "order_score": 8,
+   "order_reason": "Main headline is lost to junk at the top; the rest is in order.",
+   "grouping_score": 8,
+   "grouping_reason": "Details stay with their labels, but the headline is broken and junk is mixed with the logo text."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 8,
+   "order_reason": "Logo text lands in the middle of the WE ARE HIRING headline; the rest is in order.",
+   "grouping_score": 8,
+   "grouping_reason": "WE ARE is split from HIRING by the logo text; all job details stay together."
+  }
+ }
+}

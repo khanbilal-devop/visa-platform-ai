@@ -1,0 +1,121 @@
+{
+ "poster": 14,
+ "poster_word_count": 54,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "Barber"
+   ],
+   "wrong_words": [
+    "2MW",
+    "UDENW",
+    "I",
+    "Barberx",
+    "E",
+    "Y"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly top to bottom, but the shop sign, Good Looking and Qty lines cut into other blocks.",
+   "grouping_score": 7,
+   "grouping_reason": "Labels stay with values, but Age is split from 25 Years Old, Good Looking from Handsome Barber, and Qty splits the notes."
+  },
+  "B": {
+   "missed_words": [
+    "FOR",
+    "SAUDI",
+    "ARABIA",
+    "BARBER",
+    "SHOP",
+    "Indian",
+    "Experience",
+    "Barber",
+    "Salary",
+    "1,800",
+    "SAR",
+    "200",
+    "1,000",
+    "Age",
+    "Maximum",
+    "25",
+    "Years",
+    "Old",
+    "Sector",
+    "Riyadh",
+    "Required",
+    "Skill",
+    "Test",
+    "Required",
+    "Visa",
+    "Ready",
+    "Wakala",
+    "Ready",
+    "Selection",
+    "Notes",
+    "Qty",
+    "4"
+   ],
+   "wrong_words": [
+    "2",
+    "¥?",
+    "@",
+    "} ||",
+    "Lip",
+    "Ae",
+    "eRe",
+    "TH",
+    "=",
+    "Q",
+    "Ly",
+    "ita",
+    "Z",
+    "|",
+    "ie",
+    "=."
+   ],
+   "order_score": 4,
+   "order_reason": "The few lines found run roughly top to bottom, but the two notes are swapped and most of the poster is gone.",
+   "grouping_score": 3,
+   "grouping_reason": "Some phrases hold together, but Food and Expense lose their amounts and most groups are missing."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [
+    "我"
+   ],
+   "order_score": 7,
+   "order_reason": "Follows the poster top to bottom, but left and right columns are mixed in places.",
+   "grouping_score": 6,
+   "grouping_reason": "Pay lines are intact, but Barber Shop, Age, Good Looking Handsome Barber Required and Visa/Wakala are split by other lines."
+  },
+  "D": {
+   "missed_words": [
+    "BARBER",
+    "SHOP",
+    "1,000"
+   ],
+   "wrong_words": [
+    "@2A3",
+    "StToP",
+    "4P",
+    "[,OOO",
+    "'",
+    "BLZ"
+   ],
+   "order_score": 6,
+   "order_reason": "Mostly top to bottom, but columns mix and Age and good are dumped at the end.",
+   "grouping_score": 5,
+   "grouping_reason": "Pay lines hold, but Age is cut off from its value, good is pulled from its sentence, and Visa/Wakala is split."
+  },
+  "E": {
+   "missed_words": [
+    "BARBER",
+    "SHOP"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Headline first, then details, side text, notes and quantity in natural order.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label stays with its value and all phrases stay together."
+  }
+ }
+}

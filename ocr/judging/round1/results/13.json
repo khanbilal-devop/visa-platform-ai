@@ -1,0 +1,65 @@
+{
+ "poster": 13,
+ "poster_word_count": 83,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "Salary",
+    "Key",
+    "Benefits",
+    "Salary",
+    "Key",
+    "Benefits"
+   ],
+   "wrong_words": [
+    "~~",
+    "a",
+    "¥",
+    "<",
+    "<",
+    "es",
+    "¥",
+    "<",
+    "p7"
+   ],
+   "order_score": 7,
+   "order_reason": "Each job reads in order, but Doha, Qatar and the intro line come after the whole Safety Officer block.",
+   "grouping_score": 8,
+   "grouping_reason": "Each job stays with its own details and pay, but the Salary and Key Benefits labels are gone."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [
+    "="
+   ],
+   "order_score": 6,
+   "order_reason": "Mostly top to bottom, but the job columns are mixed and Key, Key, Salary are dumped at the end.",
+   "grouping_score": 4,
+   "grouping_reason": "The two jobs are interleaved, Key is split from Benefits, and Salary is pulled out of Leave Salary."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 7,
+   "order_reason": "Headline first and rows run top to bottom, but the two job columns are mixed line by line.",
+   "grouping_score": 5,
+   "grouping_reason": "Lines are whole, but both jobs' titles, labels and values are interleaved, so it is unclear which salary goes with which job."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 7,
+   "order_reason": "Headline first and rows run top to bottom, but the two job columns are mixed line by line.",
+   "grouping_score": 5,
+   "grouping_reason": "Lines are whole, but both jobs' titles, labels and values are interleaved, so it is unclear which salary goes with which job."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster: headline, intro, then each job card top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Each job keeps its own qualification, experience, salary and benefits together (& is written as &amp;, not counted as a wrong word)."
+  }
+ }
+}

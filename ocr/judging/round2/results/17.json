@@ -1,0 +1,102 @@
+{
+ "poster": 17,
+ "poster_word_count": 42,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "DRIVER",
+    "MEDLOG (container)"
+   ],
+   "wrong_words": [
+    "DRVER",
+    "a",
+    "IEOLOG",
+    "MMING",
+    "à"
+   ],
+   "order_score": 7,
+   "order_reason": "Top to bottom overall, but the logo splits the headline and truck text cuts into the details.",
+   "grouping_score": 7,
+   "grouping_reason": "Salary stays with its amount, but the headline, allowance and accommodation lines are split by stray text."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [
+    "ont",
+    "ANe"
+   ],
+   "order_score": 7,
+   "order_reason": "Top to bottom overall, but the logo and headline are mixed and truck text cuts into the details.",
+   "grouping_score": 7,
+   "grouping_reason": "Salary stays with its amount, but logo and tagline, allowance and accommodation lines are split."
+  },
+  "C": {
+   "missed_words": [
+    "MEDLOG (truck)",
+    "MEDLOG (container)",
+    "VOLVO"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Follows the poster from headline to interview line.",
+   "grouping_score": 10,
+   "grouping_reason": "All related words and lines stay together."
+  },
+  "D": {
+   "missed_words": [
+    "MEDLOG",
+    "MEDLOG (truck)",
+    "MEDLOG (container)",
+    "URGENT",
+    "TRAILER"
+   ],
+   "wrong_words": [
+    "MZDLOG",
+    "URCENT",
+    "IRAILER",
+    "MzdloG",
+    "Nzaloe"
+   ],
+   "order_score": 8,
+   "order_reason": "Mostly right, but logo and headline are mixed and the container text lands at the end.",
+   "grouping_score": 8,
+   "grouping_reason": "Most groups hold, but logo and tagline are split and truck text cuts the salary from the allowance."
+  },
+  "E": {
+   "missed_words": [
+    "Transport",
+    "Logistics",
+    "DRIVER",
+    "SAR",
+    "1600",
+    "200",
+    "Requirements",
+    "NAQAL",
+    "SHAKEEL",
+    "REQUIRED",
+    "MEDLOG (truck)",
+    "MEDLOG (container)",
+    "VOLVO"
+   ],
+   "wrong_words": [
+    "y",
+    "F",
+    "a",
+    "S",
+    "fe",
+    "y",
+    "pee",
+    "ae",
+    "[0",
+    "RE",
+    "FOL",
+    "JIRED",
+    "ra"
+   ],
+   "order_score": 7,
+   "order_reason": "What was read is in the right order, but junk and gaps break the flow.",
+   "grouping_score": 5,
+   "grouping_reason": "Salary has no amount, food has no 200, and the job title and license name are cut off."
+  }
+ }
+}

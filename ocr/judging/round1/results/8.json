@@ -1,0 +1,129 @@
+{
+ "poster": 8,
+ "poster_word_count": 92,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [
+    "SHEFFET",
+    "PUNCH"
+   ],
+   "order_score": 10,
+   "order_reason": "Follows the poster from headline to footer, block by block.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label sits with its value and every job block stays whole."
+  },
+  "B": {
+   "missed_words": [
+    "DUBAI",
+    "Better",
+    "Opportunities",
+    "Brighter",
+    "Future",
+    "ELECTRICIAN",
+    "QTY",
+    "5",
+    "COMPANY",
+    "PLUMBER",
+    "QTY",
+    "5",
+    "ACCOMMODATION",
+    "COMPANY",
+    "QTY",
+    "5",
+    "COMPANY",
+    "1,800",
+    "DUBAI",
+    "UAE",
+    "DIRECT",
+    "COMPANY"
+   ],
+   "wrong_words": [
+    "L}",
+    "A)",
+    "MPANY",
+    "4",
+    "ai",
+    "ree]",
+    "SE",
+    "umsen",
+    "om",
+    "e",
+    "@S",
+    "accommovarion",
+    "i",
+    "OMPANY",
+    "md",
+    "aa)",
+    "em",
+    "ory,",
+    "Atami",
+    "e",
+    "'O)",
+    "OMPANY",
+    "@@e",
+    "@@X",
+    "§W",
+    "A",
+    "1 ,000",
+    "wi",
+    "sf"
+   ],
+   "order_score": 5,
+   "order_reason": "Broadly top to bottom, but the first job's duty comes before its salary and junk breaks the flow.",
+   "grouping_score": 4,
+   "grouping_reason": "Columns are read across in rows, and two job titles and all quantities are gone, so details lose their job."
+  },
+  "C": {
+   "missed_words": [
+    "Opportunities",
+    "Brighter",
+    "Future"
+   ],
+   "wrong_words": [
+    "B",
+    "Orgagunities",
+    "Futwre"
+   ],
+   "order_score": 8,
+   "order_reason": "Mostly top to bottom, but the top-right slogan lands at the very end and columns are read across.",
+   "grouping_score": 5,
+   "grouping_reason": "Salary, duty and accommodation labels are split from their values, and wrapped lines are mixed across columns; job titles and quantities stay close."
+  },
+  "D": {
+   "missed_words": [
+    "04"
+   ],
+   "wrong_words": [
+    "O4"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly top to bottom, but the slogan is mixed into the headline and columns are read across.",
+   "grouping_score": 5,
+   "grouping_reason": "Salary, duty and accommodation labels are split from their values, and wrapped lines are mixed across columns; job titles and quantities stay close."
+  },
+  "E": {
+   "missed_words": [
+    "DUBAI",
+    "Opportunities",
+    "Brighter",
+    "Future",
+    "COMPANY"
+   ],
+   "wrong_words": [
+    "Breceredae",
+    "Pprigitr",
+    "DUBA",
+    "PFibure",
+    "Cop",
+    "Sop",
+    "Gop",
+    "DIRECTCOM"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly top to bottom, but garbled slogan words break up the headline and columns are read across.",
+   "grouping_score": 5,
+   "grouping_reason": "Salary, duty and accommodation labels are split from their values, and wrapped lines are mixed across columns; job titles and quantities stay close."
+  }
+ }
+}

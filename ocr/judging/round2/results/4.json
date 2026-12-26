@@ -1,0 +1,72 @@
+{
+ "poster": 4,
+ "poster_word_count": 84,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "1100"
+   ],
+   "wrong_words": [
+    "I100"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster; the logo text comes just before the main headline.",
+   "grouping_score": 9,
+   "grouping_reason": "Nearly all groups intact; 'Overtime (OT)' and 'Good' are split onto separate lines."
+  },
+  "B": {
+   "missed_words": [
+    "REQUIRED"
+   ],
+   "wrong_words": [
+    "REOUIRED"
+   ],
+   "order_score": 7,
+   "order_reason": "Logo text cuts into the middle of the headline; the rest is in order.",
+   "grouping_score": 7,
+   "grouping_reason": "'WE ARE' is split from 'HIRING' by the logo text; all else stays together."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [
+    "coo"
+   ],
+   "order_score": 7,
+   "order_reason": "Headline and logo text are mixed together at the top; the rest is in order.",
+   "grouping_score": 6,
+   "grouping_reason": "Both 'WE ARE HIRING' and 'REPUTED COMPANY IN SAUDI ARABIA' are broken up; the rest is fine."
+  },
+  "D": {
+   "missed_words": [
+    "WE",
+    "ARE",
+    "IN",
+    "SAUDI",
+    "ARABIA",
+    "Salary"
+   ],
+   "wrong_words": [
+    "uy",
+    "WX",
+    "saiary",
+    "'e",
+    "0",
+    "23"
+   ],
+   "order_score": 8,
+   "order_reason": "Order is right, but part of the headline and logo text is missing at the top.",
+   "grouping_score": 8,
+   "grouping_reason": "Details stay together; the headline and logo text are only partly there."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "&amp;"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster, but the top-right logo text comes at the very end.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label, value and heading stays together."
+  }
+ }
+}

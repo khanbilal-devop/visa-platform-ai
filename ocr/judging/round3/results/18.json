@@ -1,0 +1,88 @@
+{
+ "poster": 18,
+ "poster_word_count": 58,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Follows the poster from headline to footer.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label sits with its value and each box stays whole."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 6,
+   "order_reason": "Top and footer are right, but the left and right boxes are mixed line by line.",
+   "grouping_score": 5,
+   "grouping_reason": "Labels are split from values and the four benefits are broken apart."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 4,
+   "order_reason": "Headline words Romania and Truck land at the end, and the two boxes are mixed.",
+   "grouping_score": 4,
+   "grouping_reason": "Job title is broken up, labels are split from values and benefits are split."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [
+    "PA",
+    "A",
+    "1ai",
+    "JESTE",
+    "EE",
+    "B",
+    "LEIEI",
+    "U",
+    "J",
+    "a",
+    "L",
+    "C"
+   ],
+   "order_score": 6,
+   "order_reason": "Starts and ends right, but the two middle boxes are mixed and junk cuts in.",
+   "grouping_score": 4,
+   "grouping_reason": "Labels are split from values, benefits are split and junk sits between lines."
+  },
+  "E": {
+   "missed_words": [
+    "ROMANIA",
+    "Heavy",
+    "Truck",
+    "Trailer",
+    "Driver",
+    "Job",
+    "Opportunity",
+    "Employer",
+    "SC",
+    "Express",
+    "Euroscan",
+    "Salary",
+    "English",
+    "is",
+    "Must"
+   ],
+   "wrong_words": [
+    "-6",
+    "per:",
+    "ff",
+    "Se",
+    "fs)",
+    "s",
+    "yume",
+    "iv)",
+    "Mugs",
+    "Ss",
+    "g",
+    "a"
+   ],
+   "order_score": 6,
+   "order_reason": "What is there runs in the right order, but the whole top part is missing.",
+   "grouping_score": 6,
+   "grouping_reason": "Most labels stay with values, but salary has no label and benefits are split across two rows."
+  }
+ }
+}

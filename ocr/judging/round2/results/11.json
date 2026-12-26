@@ -1,0 +1,118 @@
+{
+ "poster": 11,
+ "poster_word_count": 59,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "المراعي",
+    "02"
+   ],
+   "wrong_words": [
+    "LCYOJI",
+    "O2"
+   ],
+   "order_score": 8,
+   "order_reason": "Follows the poster top to bottom, but 200 and the salary land in the middle of the job title.",
+   "grouping_score": 7,
+   "grouping_reason": "Trailer and Driver are split by 200 and 1900+OT; all other lines stay together."
+  },
+  "B": {
+   "missed_words": [
+    "المراعي",
+    "Almarai",
+    "OT"
+   ],
+   "wrong_words": [
+    "LledoJI",
+    "Almorq",
+    "0T"
+   ],
+   "order_score": 9,
+   "order_reason": "Same order as the poster, only the English note comes after the salary.",
+   "grouping_score": 8,
+   "grouping_reason": "Job title, quantity and salary stay close; the date and the age line are broken over lines, and the English note is cut from the title."
+  },
+  "C": {
+   "missed_words": [
+    "SAUDI",
+    "ARABIA",
+    "KSA",
+    "المراعي",
+    "Almarai",
+    "CLIENT",
+    "INTERVIEW",
+    "IN",
+    "DELHI",
+    "ON",
+    "23.12.2026",
+    "QTY",
+    "SALARY",
+    "BASIC",
+    "ENGLISH",
+    "REQUIRED",
+    "OT",
+    "TERMS",
+    "CONDITIONS",
+    "TERMS",
+    "CONDITIONS",
+    "08",
+    "HOURS",
+    "DUTY",
+    "OT",
+    "GULF",
+    "RETURN",
+    "HIGHLY",
+    "PREFERED",
+    "AGE",
+    "AGE",
+    "33",
+    "TO",
+    "46",
+    "YEARS",
+    "CANDIDATES",
+    "HAVING",
+    "05-06",
+    "YEARS",
+    "EXP",
+    "CONTRACT",
+    "PERIOD",
+    "02",
+    "YEARS"
+   ],
+   "wrong_words": [
+    "cn—i,o",
+    "JI",
+    "Axlirmmooarai",
+    "OTY"
+   ],
+   "order_score": 6,
+   "order_reason": "What is there runs top to bottom, but Qty comes before Category and the whole lower part is gone.",
+   "grouping_score": 5,
+   "grouping_reason": "Trailer Driver, 200 and 1900+ stay close, but the country, salary label, OT and all terms are lost."
+  },
+  "D": {
+   "missed_words": [
+    "المراعي"
+   ],
+   "wrong_words": [
+    "1",
+    "nobol"
+   ],
+   "order_score": 9,
+   "order_reason": "Same order as the poster, only the English note comes after the salary.",
+   "grouping_score": 8,
+   "grouping_reason": "Job title, quantity and salary stay close; the company name is split over lines and the English note is cut from the title."
+  },
+  "E": {
+   "missed_words": [
+    "المراعي",
+    "Almarai"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from top to bottom and left to right.",
+   "grouping_score": 10,
+   "grouping_reason": "Each table cell stays whole, and the job title, note, quantity and salary follow each other."
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "poster": 9,
+ "poster_word_count": 35,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "حلاق"
+   ],
+   "wrong_words": [
+    "Ex",
+    "D24j",
+    "G1"
+   ],
+   "order_score": 8,
+   "order_reason": "Follows the poster top to bottom; only the last three-column row is read across, with junk in it.",
+   "grouping_score": 7,
+   "grouping_reason": "Main labels sit with their values, but Send CV, Work Video and Passport Copy are split and the visa value is missing."
+  },
+  "B": {
+   "missed_words": [
+    "PASSPORT (icon)"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Same order as the poster from headline to bottom row.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label sits with its value and the bottom three items are kept whole."
+  },
+  "C": {
+   "missed_words": [
+    "حلاق"
+   ],
+   "wrong_words": [],
+   "order_score": 9,
+   "order_reason": "Follows the poster; only the bottom three columns are read across line by line.",
+   "grouping_score": 7,
+   "grouping_reason": "Main labels sit with their values, but Send CV, Work Video and Passport Copy are split and the visa value is missing."
+  },
+  "D": {
+   "missed_words": [
+    "حلاق"
+   ],
+   "wrong_words": [
+    "001",
+    "UDE",
+    "ENEN",
+    "n",
+    "L",
+    "TTRLI",
+    "gs",
+    "a"
+   ],
+   "order_score": 8,
+   "order_reason": "Right order overall, but junk breaks the flow and the bottom columns are read across.",
+   "grouping_score": 6,
+   "grouping_reason": "Junk sits between Duty and 10 Hours and inside the headline, and the bottom three items are split."
+  },
+  "E": {
+   "missed_words": [
+    "URGENT",
+    "REQUIREMENT",
+    "FOR (headline)",
+    "SAUDI",
+    "ARABIA",
+    "Professional",
+    "Barber",
+    "Fresh",
+    "1500",
+    "حلاق",
+    "PASSPORT (icon)"
+   ],
+   "wrong_words": [
+    "00",
+    "Ovo",
+    "Y",
+    "hye",
+    "3|",
+    "aad"
+   ],
+   "order_score": 6,
+   "order_reason": "What is there runs top to bottom, but the headline and job title are missing and the bottom row is read across.",
+   "grouping_score": 5,
+   "grouping_reason": "Duty and Sector keep their values, but Position has no job title, the salary is broken and the bottom items are split."
+  }
+ }
+}

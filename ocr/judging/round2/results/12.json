@@ -1,0 +1,146 @@
+{
+ "poster": 12,
+ "poster_word_count": 93,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "ADVT.",
+    "II",
+    "nd",
+    "KSRTC",
+    "B-1731/KER/part/100/5/10254/2023"
+   ],
+   "wrong_words": [
+    "l",
+    "ADVI",
+    "icia",
+    "Cablel",
+    "I",
+    "I",
+    "I",
+    "5",
+    "lind",
+    "KSRTCE",
+    "A",
+    "B-173VKER/part/100/5/10254/2023",
+    "U"
+   ],
+   "order_score": 7,
+   "order_reason": "Main body follows the poster, but background scraps come first and the footer is mixed up.",
+   "grouping_score": 6,
+   "grouping_reason": "Time, age and qualification labels are split from their values, and the address is broken up by other footer text."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [
+    "F."
+   ],
+   "order_score": 8,
+   "order_reason": "Follows the poster well; only the footer jumps between columns and a few background scraps trail at the end.",
+   "grouping_score": 7,
+   "grouping_reason": "Labels are listed apart from their values, and the address and company name are split up in the footer."
+  },
+  "C": {
+   "missed_words": [
+    "ADVT.",
+    "Release",
+    "Date",
+    "INF",
+    "24-11-2026",
+    "SOC",
+    "SHELLA",
+    "OVERSEAS",
+    "CONSULTANTS",
+    "Vyaparabhavan",
+    "Bldg",
+    "II",
+    "nd",
+    "Floor",
+    "Near",
+    "KSRTC",
+    "Bustand",
+    "Angamaly",
+    "Kerala",
+    "683572"
+   ],
+   "wrong_words": [
+    "Apt.",
+    "35"
+   ],
+   "order_score": 8,
+   "order_reason": "Main body is in poster order, with a few background scraps at the start and end.",
+   "grouping_score": 7,
+   "grouping_reason": "Job details stay together, but time, age and qualification labels are split from their values."
+  },
+  "D": {
+   "missed_words": [
+    "ADVT.",
+    "Release",
+    "Date",
+    "INF",
+    "24-11-2026",
+    "II",
+    "Floor",
+    "B-1731/KER/part/100/5/10254/2023"
+   ],
+   "wrong_words": [
+    "1",
+    "Mi",
+    "o]",
+    "Sarbia",
+    "tician",
+    "Amn",
+    "Feenanoc",
+    "Jrn",
+    "0@",
+    "qD",
+    "Il",
+    "Flor",
+    "B8-1731/KER/part/100/5/10254/2023",
+    "35"
+   ],
+   "order_score": 6,
+   "order_reason": "Main body is in order, but junk comes first, Tray lands at the very end and the footer is mixed.",
+   "grouping_score": 6,
+   "grouping_reason": "Labels are split from values, Tray is cut from Cable, and the address and company name are broken up."
+  },
+  "E": {
+   "missed_words": [
+    "ADVT.",
+    "Release",
+    "Date",
+    "INF",
+    "24-11-2026",
+    "Urgent",
+    "Requirement",
+    "For",
+    "97785",
+    "SOC",
+    "CONSULTANTS",
+    "Vyaparabhavan",
+    "Bldg",
+    "II",
+    "nd",
+    "Floor",
+    "Near",
+    "KSRTC",
+    "Bustand",
+    "Angamaly",
+    "Kerala",
+    "683572"
+   ],
+   "wrong_words": [
+    "Wise",
+    "q",
+    "eq",
+    "HW",
+    "7785",
+    "5K"
+   ],
+   "order_score": 9,
+   "order_reason": "What it read follows the poster top to bottom, with small junk bits in between.",
+   "grouping_score": 8,
+   "grouping_reason": "Most lines stay whole and the label row sits right above its value row, with small junk in the CCTV line."
+  }
+ }
+}

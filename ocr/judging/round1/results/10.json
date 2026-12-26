@@ -1,0 +1,112 @@
+{
+ "poster": 10,
+ "poster_word_count": 46,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "AED",
+    "VISA",
+    "QUANTITY",
+    "02",
+    "STABLE",
+    "OPPORTUNITY"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "All the text it has follows the poster from top to bottom.",
+   "grouping_score": 10,
+   "grouping_reason": "Labels stay with their values and each phrase is kept whole."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [
+    "DUBAÍ",
+    "nh"
+   ],
+   "order_score": 8,
+   "order_reason": "Mostly right, but the three bottom columns are read across and IN DUBAI comes after the note.",
+   "grouping_score": 7,
+   "grouping_reason": "Labels and values stay together, but the three benefit phrases are mixed and IN DUBAI is split from its slogan."
+  },
+  "C": {
+   "missed_words": [
+    "Your",
+    "Future"
+   ],
+   "wrong_words": [
+    "{owv",
+    "Futute",
+    "alu"
+   ],
+   "order_score": 7,
+   "order_reason": "Good at the top, but the benefit columns are mixed and the slogan lands inside the note.",
+   "grouping_score": 6,
+   "grouping_reason": "Salary and duty are fine, but the benefits, the note and the slogan are broken up."
+  },
+  "D": {
+   "missed_words": [
+    "AED",
+    "FOOD",
+    "DUTY",
+    "VISA",
+    "VISA",
+    "QUANTITY",
+    "02",
+    "PROFESSIONAL",
+    "STABLE",
+    "OPPORTUNITY",
+    "GROW",
+    "YOUR",
+    "CAREER",
+    "Future",
+    "Note",
+    "This",
+    "work",
+    "is",
+    "of",
+    "hand",
+    "press",
+    "not",
+    "steam",
+    "press"
+   ],
+   "wrong_words": [
+    "ap",
+    "el",
+    "Ge",
+    "Foop",
+    "%",
+    "|",
+    "WZ",
+    "=",
+    "}»",
+    "cP",
+    "g",
+    "eS",
+    "a,",
+    "ivi",
+    "Fulwre",
+    "yes",
+    "n",
+    "si"
+   ],
+   "order_score": 8,
+   "order_reason": "The text it has runs top to bottom, but junk and big gaps break the flow.",
+   "grouping_score": 5,
+   "grouping_reason": "Salary stays near its value, but the duty and visa labels are gone and phrases are cut or mixed with junk."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "ttl",
+    "ae",
+    "L",
+    "@"
+   ],
+   "order_score": 8,
+   "order_reason": "Mostly right, but the benefit columns are read across and IN DUBAI falls inside the note.",
+   "grouping_score": 7,
+   "grouping_reason": "Labels and values stay together, but the benefit phrases are mixed and the note is split by IN DUBAI."
+  }
+ }
+}

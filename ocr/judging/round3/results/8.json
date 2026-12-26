@@ -1,0 +1,127 @@
+{
+ "poster": 8,
+ "poster_word_count": 92,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "Opportunities",
+    "Brighter",
+    "Future"
+   ],
+   "wrong_words": [
+    "Orgagunities",
+    "Futwre",
+    "B"
+   ],
+   "order_score": 7,
+   "order_reason": "Sections run top to bottom, but lines inside each job mix across columns and the top slogan comes last",
+   "grouping_score": 5,
+   "grouping_reason": "Labels are listed first and values after, and 'AED 1,400 +' is split from 'OVERTIME' and 'PROVIDED BY' from 'COMPANY' in all three jobs; DUCT is split from FABRICATOR."
+  },
+  "B": {
+   "missed_words": [
+    "DUBAI",
+    "Opportunities",
+    "Brighter",
+    "Future",
+    "COMPANY"
+   ],
+   "wrong_words": [
+    "Breceredae",
+    "Pprigitr",
+    "DUBA",
+    "PFibure",
+    "Cop",
+    "Sop",
+    "Gop",
+    "DIRECTCOM"
+   ],
+   "order_score": 6,
+   "order_reason": "Sections run top to bottom, but the garbled slogan breaks up the headline and job lines mix across columns",
+   "grouping_score": 5,
+   "grouping_reason": "Labels are listed first and values after, and 'AED 1,400 +' is split from 'OVERTIME' and 'PROVIDED BY' from 'COMPANY' in all three jobs; DUCT is split from FABRICATOR."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [
+    "SHEFFET",
+    "PUNCH"
+   ],
+   "order_score": 10,
+   "order_reason": "Follows the poster from headline to footer, column by column",
+   "grouping_score": 10,
+   "grouping_reason": "Each job, label and value stays together"
+  },
+  "D": {
+   "missed_words": [
+    "DUBAI",
+    "Better",
+    "Opportunities",
+    "Brighter",
+    "Future",
+    "ELECTRICIAN",
+    "QTY",
+    "5",
+    "COMPANY",
+    "PLUMBER",
+    "QTY",
+    "5",
+    "ACCOMMODATION",
+    "COMPANY",
+    "QTY",
+    "5",
+    "COMPANY",
+    "1,800",
+    "DUBAI",
+    "UAE",
+    "DIRECT",
+    "COMPANY"
+   ],
+   "wrong_words": [
+    "L}",
+    "A)",
+    "MPANY",
+    "4 ai ree]",
+    "SE",
+    "umsen",
+    "om",
+    "e",
+    "@S",
+    "accommovarion",
+    "i",
+    "OMPANY",
+    "md",
+    "aa)",
+    "em",
+    "ory,",
+    "Atami",
+    "e",
+    "'O)",
+    "OMPANY",
+    "@@e",
+    "@@X",
+    "§W",
+    "A",
+    "1 ,000",
+    "wi",
+    "sf"
+   ],
+   "order_score": 5,
+   "order_reason": "Broadly top to bottom, but the first job's salary comes after its duty and housing, and junk breaks the flow",
+   "grouping_score": 4,
+   "grouping_reason": "Two job titles are lost so their details have no owner, and columns are merged across lines"
+  },
+  "E": {
+   "missed_words": [
+    "04"
+   ],
+   "wrong_words": [
+    "O4"
+   ],
+   "order_score": 7,
+   "order_reason": "Sections run top to bottom, but the slogan is mixed into the headline and job lines mix across columns",
+   "grouping_score": 5,
+   "grouping_reason": "Labels are listed first and values after, and 'AED 1,400 +' is split from 'OVERTIME' and 'PROVIDED BY' from 'COMPANY' in all three jobs; DUCT is split from FABRICATOR and 'Better' from its slogan."
+  }
+ }
+}

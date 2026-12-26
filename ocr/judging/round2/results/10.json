@@ -1,0 +1,108 @@
+{
+ "poster": 10,
+ "poster_word_count": 46,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [
+    "DUBAÍ",
+    "nh"
+   ],
+   "order_score": 7,
+   "order_reason": "Top part is in order, but the three benefit columns are read across and IN DUBAI comes after the note.",
+   "grouping_score": 7,
+   "grouping_reason": "Salary, duty, visa and quantity stay with their values, but the three benefit phrases are split up and IN DUBAI is cut off from its slogan."
+  },
+  "B": {
+   "missed_words": [
+    "AED",
+    "VISA (icon)",
+    "QUANTITY",
+    "02",
+    "STABLE",
+    "OPPORTUNITY"
+   ],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Everything it read follows the poster order.",
+   "grouping_score": 10,
+   "grouping_reason": "All labels, values and phrases it read stay together."
+  },
+  "C": {
+   "missed_words": [
+    "Your",
+    "Future"
+   ],
+   "wrong_words": [
+    "{owv",
+    "Futute",
+    "alu"
+   ],
+   "order_score": 6,
+   "order_reason": "Top part is in order, but the benefit columns are mixed and the slogan is tangled with the note.",
+   "grouping_score": 5,
+   "grouping_reason": "Labels stay near their values, but the benefit phrases, the note and the slogan are all split up."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [
+    "ttl",
+    "ae",
+    "L",
+    "@"
+   ],
+   "order_score": 7,
+   "order_reason": "Top part is in order, but the benefit columns are read across and IN DUBAI lands inside the note.",
+   "grouping_score": 6,
+   "grouping_reason": "Labels stay near their values, but the benefit phrases are split and the note is broken by IN DUBAI."
+  },
+  "E": {
+   "missed_words": [
+    "AED",
+    "FOOD",
+    "DUTY",
+    "VISA (label)",
+    "VISA (icon)",
+    "QUANTITY",
+    "02",
+    "PROFESSIONAL",
+    "STABLE",
+    "OPPORTUNITY",
+    "GROW",
+    "YOUR",
+    "CAREER",
+    "Future",
+    "Note",
+    "This",
+    "work",
+    "is",
+    "of",
+    "hand",
+    "press",
+    "not",
+    "steam",
+    "press"
+   ],
+   "wrong_words": [
+    "ap",
+    "el",
+    "Ge",
+    "Foop",
+    "WZ",
+    "cP",
+    "g",
+    "eS",
+    "a",
+    "ivi",
+    "Fulwre",
+    "yes",
+    "n",
+    "si"
+   ],
+   "order_score": 8,
+   "order_reason": "What it read runs top to bottom, but junk text breaks the flow.",
+   "grouping_score": 5,
+   "grouping_reason": "Salary stays near its value, but duty and visa values have no labels and junk sits between lines."
+  }
+ }
+}

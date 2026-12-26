@@ -1,0 +1,153 @@
+{
+ "poster": 12,
+ "poster_word_count": 93,
+ "scores": {
+  "A": {
+   "missed_words": [],
+   "wrong_words": [
+    "F.",
+    "85",
+    "7592"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster top to bottom; only the footer columns are mixed and a few background bits sit at the end.",
+   "grouping_score": 7,
+   "grouping_reason": "Most lines stay whole, but Time/Age/Qualification labels are split from their values and the address is mixed with the email and company name."
+  },
+  "B": {
+   "missed_words": [
+    "ADVT",
+    "Cable",
+    "II",
+    "nd",
+    "KSRTC",
+    "B-1731/KER/part/100/5/10254/2023"
+   ],
+   "wrong_words": [
+    "l",
+    "ADVI",
+    "icia",
+    "Cablel",
+    "I",
+    "I",
+    "I",
+    "5",
+    "lind",
+    "KSRTCE",
+    "A",
+    "B-173VKER/part/100/5/10254/2023",
+    "U"
+   ],
+   "order_score": 8,
+   "order_reason": "Main text is in order, with stray background words at the top and a mixed footer.",
+   "grouping_score": 7,
+   "grouping_reason": "Main lines stay whole, but labels are split from their values and the address is broken up by other footer text."
+  },
+  "C": {
+   "missed_words": [
+    "ADVT",
+    "Release",
+    "Date",
+    "INF",
+    "24-11-2026",
+    "II",
+    "Floor",
+    "B-1731/KER/part/100/5/10254/2023"
+   ],
+   "wrong_words": [
+    "1",
+    "Mi",
+    "o]",
+    "Sarbia",
+    "tician",
+    "Amn",
+    "Feenanoc",
+    "Jrn",
+    "0@",
+    "qD",
+    "Il",
+    "Flor",
+    "B8-1731/KER/part/100/5/10254/2023",
+    "35",
+    "7592"
+   ],
+   "order_score": 7,
+   "order_reason": "Main text is in order, but junk comes first, the footer is mixed and 'Tray' lands at the very end.",
+   "grouping_score": 6,
+   "grouping_reason": "Many lines hold together, but labels are split from values, 'Tray' is cut from 'Cable' and the address is broken up."
+  },
+  "D": {
+   "missed_words": [
+    "ADVT",
+    "Release",
+    "Date",
+    "INF",
+    "24-11-2026",
+    "Urgent",
+    "Requirement",
+    "For",
+    "97785",
+    "SOC",
+    "CONSULTANTS",
+    "Vyaparabhavan",
+    "Bldg",
+    "II",
+    "nd",
+    "Floor",
+    "Near",
+    "KSRTC",
+    "Bustand",
+    "Angamaly",
+    "Kerala",
+    "683572"
+   ],
+   "wrong_words": [
+    "Wise",
+    "q",
+    "eq",
+    "HW",
+    "7785",
+    "5K"
+   ],
+   "order_score": 9,
+   "order_reason": "What it read follows the poster order from top to bottom, with small junk bits in between.",
+   "grouping_score": 8,
+   "grouping_reason": "Lines and salary stay together; the Time/Age/Qualification labels sit in one row above their values."
+  },
+  "E": {
+   "missed_words": [
+    "ADVT",
+    "Release",
+    "Date",
+    "INF",
+    "24-11-2026",
+    "SOC",
+    "SHELLA",
+    "OVERSEAS",
+    "CONSULTANTS",
+    "Vyaparabhavan",
+    "Bldg",
+    "II",
+    "nd",
+    "Floor",
+    "Near",
+    "KSRTC",
+    "Bustand",
+    "Angamaly",
+    "Kerala",
+    "683572"
+   ],
+   "wrong_words": [
+    "pe",
+    "ctrician",
+    "Apt.",
+    "35",
+    "7592"
+   ],
+   "order_score": 9,
+   "order_reason": "Follows the poster order, with a few background bits at the start and end.",
+   "grouping_score": 8,
+   "grouping_reason": "Job details, salary and contacts stay together, but Time/Age/Qualification labels are split from their values."
+  }
+ }
+}

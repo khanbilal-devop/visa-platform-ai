@@ -1,0 +1,88 @@
+{
+ "poster": 18,
+ "poster_word_count": 58,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "ROMANIA",
+    "Heavy",
+    "Truck",
+    "Trailer",
+    "Driver",
+    "Job",
+    "Opportunity",
+    "Employer",
+    "SC",
+    "Express",
+    "Euroscan",
+    "Salary",
+    "English",
+    "is",
+    "Must"
+   ],
+   "wrong_words": [
+    "-6",
+    "per:",
+    "ff",
+    "‘Se",
+    "fs)",
+    "s",
+    "yume",
+    "iv)",
+    "Mugs",
+    "Ss",
+    "g",
+    "a"
+   ],
+   "order_score": 7,
+   "order_reason": "What it read runs top to bottom, but the headline and employer at the start are missing.",
+   "grouping_score": 6,
+   "grouping_reason": "Most labels sit with their values, but the salary label is gone and the bottom benefits are split across two lines."
+  },
+  "B": {
+   "missed_words": [],
+   "wrong_words": [
+    "PA",
+    "A",
+    "1ai",
+    "JESTE",
+    "EE",
+    "B",
+    "LEIEI",
+    "U",
+    "J",
+    "a",
+    "L",
+    "C"
+   ],
+   "order_score": 6,
+   "order_reason": "Headline first and footer last, but the left and right boxes are mixed line by line.",
+   "grouping_score": 4,
+   "grouping_reason": "Process Time and Visa Appointment are split from their values, and the bottom benefits are broken apart."
+  },
+  "C": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 10,
+   "order_reason": "Follows the poster from headline to footer, one box at a time.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label stays with its value and each benefit is kept whole."
+  },
+  "D": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 4,
+   "order_reason": "ROMANIA and Truck land at the very end, the job title is out of order, and the two boxes are mixed.",
+   "grouping_score": 4,
+   "grouping_reason": "The job title is broken up, and labels and benefits are split from their other half."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [],
+   "order_score": 7,
+   "order_reason": "Headline first and footer last, but the left and right boxes are mixed line by line.",
+   "grouping_score": 5,
+   "grouping_reason": "Title and salary are intact, but Process Time, Visa Appointment and the bottom benefits are split up."
+  }
+ }
+}

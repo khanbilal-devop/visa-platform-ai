@@ -1,0 +1,6 @@
+ocr,avg_order_0_10,avg_grouping_0_10,missed_words,missed_percent,wrong_words,wrong_percent
+paddleocr,7.9,7.05,18,1.2,26,1.7
+doctr,7.45,6.5,31,2.1,108,7.2
+surya,9.8,9.8,46,3.1,23,1.5
+easyocr,7.5,6.25,50,3.4,62,4.2
+tesseract,6.95,5.75,334,22.4,246,16.5

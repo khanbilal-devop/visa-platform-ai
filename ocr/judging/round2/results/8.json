@@ -1,0 +1,129 @@
+{
+ "poster": 8,
+ "poster_word_count": 92,
+ "scores": {
+  "A": {
+   "missed_words": [
+    "Opportunities",
+    "Brighter",
+    "Future"
+   ],
+   "wrong_words": [
+    "B",
+    "Orgagunities",
+    "Futwre"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly top to bottom, but the top-right slogan is at the very end and QTY splits DUCT FABRICATOR.",
+   "grouping_score": 5,
+   "grouping_reason": "Labels are listed apart from their values, and AED 1,400 + is split from OVERTIME in every job."
+  },
+  "B": {
+   "missed_words": [
+    "DUBAI",
+    "Better",
+    "Opportunities",
+    "Brighter",
+    "Future",
+    "ELECTRICIAN",
+    "QTY",
+    "5",
+    "COMPANY",
+    "PLUMBER",
+    "QTY",
+    "5",
+    "ACCOMMODATION",
+    "COMPANY",
+    "QTY",
+    "5",
+    "COMPANY",
+    "1,800",
+    "DUBAI",
+    "UAE",
+    "DIRECT",
+    "COMPANY"
+   ],
+   "wrong_words": [
+    "L}",
+    "A)",
+    "MPANY",
+    "4",
+    "ai",
+    "ree]",
+    "SE",
+    "umsen",
+    "om",
+    "e",
+    "@S",
+    "accommovarion",
+    "i",
+    "OMPANY",
+    "md",
+    "aa)",
+    "em",
+    "ory,",
+    "Atami",
+    "e",
+    "'O)",
+    "OMPANY",
+    "@@e",
+    "@@X",
+    "§W",
+    "A",
+    "1 ,000",
+    "wi",
+    "sf"
+   ],
+   "order_score": 5,
+   "order_reason": "Sections run top to bottom, but the first job has duty before salary and junk breaks the flow.",
+   "grouping_score": 4,
+   "grouping_reason": "Row layout is partly kept, but two job titles and all quantities are lost, so details have no owner."
+  },
+  "C": {
+   "missed_words": [
+    "DUBAI",
+    "Opportunities",
+    "Brighter",
+    "Future",
+    "COMPANY"
+   ],
+   "wrong_words": [
+    "Breceredae",
+    "Pprigitr",
+    "DUBA",
+    "PFibure",
+    "Cop",
+    "Sop",
+    "Gop",
+    "DIRECTCOM"
+   ],
+   "order_score": 6,
+   "order_reason": "Mostly top to bottom, but the garbled slogan cuts into the headline and QTY splits DUCT FABRICATOR.",
+   "grouping_score": 5,
+   "grouping_reason": "Labels are listed apart from their values, and AED 1,400 + is split from OVERTIME in every job."
+  },
+  "D": {
+   "missed_words": [
+    "04"
+   ],
+   "wrong_words": [
+    "O4"
+   ],
+   "order_score": 7,
+   "order_reason": "Mostly top to bottom, but the slogan is mixed into the headline and QTY splits DUCT FABRICATOR.",
+   "grouping_score": 5,
+   "grouping_reason": "Labels are listed apart from their values, AED 1,400 + is split from OVERTIME, and the slogan is split."
+  },
+  "E": {
+   "missed_words": [],
+   "wrong_words": [
+    "SHEFFET",
+    "PUNCH"
+   ],
+   "order_score": 10,
+   "order_reason": "Follows the poster from headline to footer, with each job read in natural order.",
+   "grouping_score": 10,
+   "grouping_reason": "Every label sits with its value and each job keeps its own details together."
+  }
+ }
+}
