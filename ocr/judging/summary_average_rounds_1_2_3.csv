@@ -1,0 +1,6 @@
+ocr,order,grouping,missed,missed_pct,wrong,wrong_pct
+paddleocr,7.7,6.93,18.0,1.2,25.7,1.7
+doctr,7.28,6.43,31.0,2.1,106.7,7.1
+surya,9.77,9.78,47.0,3.2,22.7,1.5
+easyocr,7.32,6.2,50.7,3.4,60.3,4.1
+tesseract,6.85,5.7,333.3,22.4,236.0,15.9

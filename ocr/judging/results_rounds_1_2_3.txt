@@ -1,0 +1,35 @@
+
+Round 1
+OCR            order   group   missed   miss%   wrong  wrong%
+paddleocr        7.9    7.05       18     1.2      26     1.7
+doctr           7.45     6.5       31     2.1     108     7.2
+surya            9.8     9.8       46     3.1      23     1.5
+easyocr          7.5    6.25       50     3.4      62     4.2
+tesseract       6.95    5.75      334    22.4     246    16.5
+
+Round 2
+OCR            order   group   missed   miss%   wrong  wrong%
+paddleocr       7.55    6.85       18     1.2      25     1.7
+doctr           7.25    6.35       30     2.0     107     7.2
+surya           9.75    9.75       48     3.2      22     1.5
+easyocr          7.2     6.2       52     3.5      59     4.0
+tesseract       6.85     5.9      333    22.4     233    15.7
+
+Round 3
+OCR            order   group   missed   miss%   wrong  wrong%
+paddleocr       7.65     6.9       18     1.2      26     1.7
+doctr           7.15    6.45       32     2.1     105     7.0
+surya           9.75     9.8       47     3.2      23     1.5
+easyocr         7.25    6.15       50     3.4      60     4.0
+tesseract       6.75    5.45      333    22.3     229    15.4
+
+Average of rounds 1, 2, 3
+OCR            order   group   missed   miss%   wrong  wrong%
+paddleocr        7.7    6.93     18.0     1.2    25.7     1.7
+doctr           7.28    6.43     31.0     2.1   106.7     7.1
+surya           9.77    9.78     47.0     3.2    22.7     1.5
+easyocr         7.32     6.2     50.7     3.4    60.3     4.1
+tesseract       6.85     5.7    333.3    22.4   236.0    15.9
+
+order and group = average score out of 10 (higher is better)
+miss% and wrong% = share of all poster words (lower is better)

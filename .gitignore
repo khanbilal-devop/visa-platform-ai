@@ -1,0 +1,14 @@
+.venv/
+.venv-paddle/
+__pycache__/
+*.pyc
+.DS_Store
+
+# job posters: real WhatsApp images with company contact details
+data/job openings/
+
+# OCR outputs and judging inputs (can be rebuilt)
+ocr/*/output/
+ocr/paddleocr/output_boxes/
+ocr/judging/round*/input/
+ocr/judging/round*/mapping.json
