@@ -20,7 +20,12 @@ const MODELS = [
   "gemini-3.8-flash",
   "gemini-3.6-flash",
   "gemini-3.5-flash-lite",
+  // The last step is OpenRouter. When Google has no free requests left, OpenRouter picks any free model
+  // that can read pictures and send JSON. We save the name of the model it really used.
+  "openrouter/free",
 ];
+
+const isOpenRouter = (model) => model.startsWith("openrouter/");
 
 // How hard the model thinks before it answers. We always use "high", for every model.
 // More thinking is slower, but it should follow our rules better.
@@ -407,15 +412,85 @@ async function ask(client, model, image, mimeType) {
     clearTimeout(timer);
   }
 
-  // Check that the answer has all the fields we asked for.
+  return checkAnswer(answer);
+}
+
+// Turns the text a model sent into the poster data. Some models wrap their JSON in ```json marks.
+function checkAnswer(answer) {
   let poster;
   try {
-    poster = JSON.parse(answer);
+    poster = JSON.parse(answer.trim().replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/, ""));
   } catch {
     throw new NoAnswer("sent a broken answer");
   }
   if (!matchesSchema(poster, SCHEMA)) throw new NoAnswer("sent a broken answer");
   return poster;
+}
+
+// Sends the poster to OpenRouter. It picks a free model for us. Gives back the poster data and the
+// name of the model that really answered. Every problem here is "no answer", because this is the last step.
+async function askOpenRouter(model, image, mimeType) {
+  const key = process.env.OPENROUTER_API_KEY;
+  if (!key) throw new NoAnswer("is not set up (no OpenRouter key)");
+  let result;
+  try {
+    // Free providers are often busy for a few seconds (errors 429, 502, 503). We try up to 3 times.
+    const deadline = AbortSignal.timeout(WAIT_SECONDS * 1000);
+    const body = JSON.stringify({
+        model,
+        messages: [
+          {
+            role: "user",
+            content: [
+              { type: "text", text: PROMPT },
+              { type: "image_url", image_url: { url: `data:${mimeType};base64,${image}` } },
+            ],
+          },
+        ],
+        response_format: { type: "json_schema", json_schema: { name: "poster", schema: SCHEMA } },
+    });
+    let reply;
+    for (let go = 1; go <= 3; go++) {
+      reply = await fetch("https://openrouter.ai/api/v1/chat/completions", {
+        method: "POST",
+        headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+        signal: deadline,
+        body,
+      });
+      if (reply.ok || ![429, 502, 503].includes(reply.status) || go === 3) break;
+      await new Promise((done) => setTimeout(done, 4000));
+    }
+    if (!reply.ok) throw new NoAnswer(`failed (error ${reply.status})`);
+    result = await reply.json();
+  } catch (error) {
+    if (error instanceof NoAnswer) throw error;
+    if (error?.name === "TimeoutError") throw new NoAnswer(`gave no answer in ${WAIT_SECONDS} seconds`);
+    throw new NoAnswer("could not be reached");
+  }
+  const text = result?.choices?.[0]?.message?.content;
+  if (result?.error || typeof text !== "string") throw new NoAnswer("sent no answer");
+  // Double check the model it picked. It must read pictures and cost nothing. We never list a paid
+  // model as a fallback, so this should always hold, but we check before we save anything.
+  const ranBy = String(result.model ?? "");
+  await checkFreeImageModel(ranBy);
+  return { poster: checkAnswer(text), name: `openrouter: ${ranBy || "unknown model"}` };
+}
+
+// Looks the model up in OpenRouter's list. If the list says it cannot read pictures, or it is not free,
+// we refuse the answer. If the list cannot be reached or does not know the model, we let it pass.
+async function checkFreeImageModel(id) {
+  let info;
+  try {
+    const list = await fetch("https://openrouter.ai/api/v1/models", { signal: AbortSignal.timeout(10000) });
+    if (!list.ok) return;
+    info = (await list.json())?.data?.find((m) => m.id === id);
+  } catch {
+    return;
+  }
+  if (!info) return;
+  if (!info.architecture?.input_modalities?.includes("image")) throw new NoAnswer(`(${id}) cannot read pictures`);
+  const cost = Number(info.pricing?.prompt ?? 0) + Number(info.pricing?.completion ?? 0);
+  if (cost > 0) throw new NoAnswer(`(${id}) is not free`);
 }
 
 // ---- the function ----------------------------------------------------------------------------
@@ -459,7 +534,7 @@ export default async function handler(request, response) {
   if (createHash("sha256").update(bytes).digest("hex") !== id) {
     return response.status(400).json({ error: "The picture does not match the id." });
   }
-  if (!process.env.GEMINI_API_KEY) {
+  if (!isOpenRouter(MODELS[attempt]) && !process.env.GEMINI_API_KEY) {
     console.error("GEMINI_API_KEY is not set");
     return response.status(500).json({ error: "The AI key is not set." });
   }
@@ -480,19 +555,25 @@ export default async function handler(request, response) {
     );
 
     // Only one try for each model. After that the page asks the next one.
-    const client = new GoogleGenAI({
-      apiKey: process.env.GEMINI_API_KEY,
-      httpOptions: { timeout: (WAIT_SECONDS + 10) * 1000, retryOptions: { attempts: 1 } },
-    });
+    const client = isOpenRouter(MODELS[attempt])
+      ? null
+      : new GoogleGenAI({
+          apiKey: process.env.GEMINI_API_KEY,
+          httpOptions: { timeout: (WAIT_SECONDS + 10) * 1000, retryOptions: { attempts: 1 } },
+        });
 
     const model = MODELS[attempt];
     const next = attempt + 1 < MODELS.length ? attempt + 1 : null;
     console.log(`Asking ${model} (${attempt + 1} of ${MODELS.length})`);
     try {
-      const poster = fixLabels(await ask(client, model, image, mimeType));
+      let raw = null;
+      let name = model;
+      if (isOpenRouter(model)) ({ poster: raw, name } = await askOpenRouter(model, image, mimeType));
+      else raw = await ask(client, model, image, mimeType);
+      const poster = fixLabels(raw);
       // The answer and the name of the model that gave it go in the record together.
-      await collection.updateOne({ poster_id: id }, { $set: { poster_details: poster, model_name: model } });
-      return response.status(200).json({ done: true, model, jobs: poster.jobs.length });
+      await collection.updateOne({ poster_id: id }, { $set: { poster_details: poster, model_name: name } });
+      return response.status(200).json({ done: true, model: name, jobs: poster.jobs.length });
     } catch (problem) {
       if (!(problem instanceof NoAnswer)) throw problem;
       console.log(model, problem.message);
