@@ -8,7 +8,18 @@ __pycache__/
 data/job openings/
 
 # OCR outputs and judging inputs (can be rebuilt)
-ocr/*/output/
-ocr/paddleocr/output_boxes/
-ocr/judging/round*/input/
-ocr/judging/round*/mapping.json
+approach2/ocr/*/output/
+approach2/ocr/paddleocr/output_boxes/
+approach2/ocr/judging/round*/input/
+approach2/ocr/judging/round*/mapping.json
+.env
+.env.*
+!.env.example
+
+# Gemini results (can be rebuilt)
+approach-prototype/output/
+approach-prototype/final_run/
+
+# website packages and build (can be rebuilt)
+website/node_modules/
+website/dist/
